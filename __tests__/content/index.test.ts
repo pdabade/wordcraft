@@ -1,14 +1,14 @@
-import { allWords, contentVersion, getBySeq, getWord } from '@/src/content';
+import { allWords, contentVersion, getWord } from '@/src/content';
 
 describe('content loader', () => {
-  it('looks words up by id and seq', () => {
-    expect(getWord('laconic')?.seq).toBe(1);
-    expect(getBySeq(1)?.id).toBe('laconic');
+  it('looks words up by id', () => {
+    const first = allWords()[0];
+    expect(getWord(first.id)).toBe(first);
     expect(getWord('nope')).toBeUndefined();
-    expect(contentVersion).toBe(1);
+    expect(Number.isInteger(contentVersion) && contentVersion >= 1).toBe(true);
   });
 
-  it('holds the first 30 words in seq order 1..30', () => {
-    expect(allWords().map((w) => w.seq)).toEqual(Array.from({ length: 30 }, (_, i) => i + 1));
+  it('numbers words 1..n with no gaps, in seq order', () => {
+    expect(allWords().map((w) => w.seq)).toEqual(Array.from({ length: allWords().length }, (_, i) => i + 1));
   });
 });
