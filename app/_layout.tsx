@@ -103,6 +103,7 @@ export default function RootLayout(): React.JSX.Element | null {
           name="settings"
           options={{ headerShown: true, title: '', headerBackTitle: 'Today', headerShadowVisible: false, headerStyle: { backgroundColor: colors.ground }, headerTintColor: colors.accent }}
         />
+        <Stack.Screen name="challenge" options={{ presentation: 'fullScreenModal', gestureEnabled: false }} />
         <Stack.Screen name="review/session" options={{ presentation: 'fullScreenModal', gestureEnabled: false }} />
       </Stack>
     </>

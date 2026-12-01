@@ -49,3 +49,18 @@ export function shortDate(key: LocalDate): string {
   const [, m, d] = parse(key);
   return `${d} ${MONTHS[m - 1].slice(0, 3)}`;
 }
+
+/** ISO 8601 week, e.g. "2026-W49". The week belongs to the year of its Thursday. */
+export function isoWeekKey(key: LocalDate): string {
+  const [y, m, d] = parse(key);
+  const t = new Date(Date.UTC(y, m - 1, d));
+  t.setUTCDate(t.getUTCDate() - ((t.getUTCDay() + 6) % 7) + 3);
+  const year = t.getUTCFullYear();
+  const week = 1 + Math.floor((t.getTime() - Date.UTC(year, 0, 1)) / 86_400_000 / 7);
+  return `${year}-W${pad(week)}`;
+}
+
+/** "Week 49" */
+export function weekLabel(weekKey: string): string {
+  return `Week ${Number(weekKey.split('-W')[1])}`;
+}

@@ -31,3 +31,12 @@ export function listDueProgress(today: LocalDate): FullProgress[] {
     today,
   );
 }
+
+/** Word ids with a Forgot rating, most recent first. */
+export function recentForgotIds(): string[] {
+  return getDb()
+    .getAllSync<{ wordId: string }>(
+      `SELECT word_id AS wordId FROM review_log WHERE rating = 'forgot' GROUP BY word_id ORDER BY MAX(reviewed_at) DESC`,
+    )
+    .map((r) => r.wordId);
+}

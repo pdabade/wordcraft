@@ -1,4 +1,4 @@
-import { addDays, daysBetween, longDate, shortDate, toLocalDate, todayKey } from '@/src/domain/dates';
+import { addDays, daysBetween, isoWeekKey, longDate, shortDate, toLocalDate, todayKey, weekLabel } from '@/src/domain/dates';
 
 // Jest runs with TZ=Asia/Kolkata (see package.json).
 describe('dates', () => {
@@ -34,5 +34,17 @@ describe('dates', () => {
   it('formats labels', () => {
     expect(longDate('2026-12-01')).toBe('Tuesday, 1 December');
     expect(shortDate('2026-12-09')).toBe('9 Dec');
+  });
+});
+
+describe('isoWeekKey', () => {
+  it('follows ISO 8601 at year edges', () => {
+    expect(isoWeekKey('2026-12-01')).toBe('2026-W49');
+    expect(isoWeekKey('2026-12-31')).toBe('2026-W53');
+    expect(isoWeekKey('2027-01-03')).toBe('2026-W53');
+    expect(isoWeekKey('2027-01-04')).toBe('2027-W01');
+    expect(isoWeekKey('2024-12-30')).toBe('2025-W01');
+    expect(isoWeekKey('2021-01-03')).toBe('2020-W53');
+    expect(weekLabel('2026-W09')).toBe('Week 9');
   });
 });
