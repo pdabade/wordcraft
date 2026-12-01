@@ -2,9 +2,11 @@ import { create } from 'zustand';
 import { allWords, getWord } from '@/src/content';
 import type { WordEntry } from '@/src/content/types';
 import { assignWord, completeLesson, listDaily, moveUnfinished } from '@/src/db/repos/daily';
+import { wordsWithSentences } from '@/src/db/repos/journal';
 import { countDue, listProgress } from '@/src/db/repos/progress';
 import { getSetting, setSetting } from '@/src/db/repos/settings';
 import { decideToday } from '@/src/domain/dailyWord';
+import { nudgeWordId } from '@/src/domain/journal';
 import { addDays, todayKey, type LocalDate } from '@/src/domain/dates';
 import { computeStreak, type Streak } from '@/src/domain/streak';
 
@@ -15,6 +17,8 @@ interface TodayState {
   bankComplete: boolean;
   streak: Streak;
   dueCount: number;
+  /** Latest learned word with no sentence yet. */
+  nudge: WordEntry | null;
   dayOffset: number;
   load: () => void;
   complete: () => void;
@@ -32,12 +36,14 @@ export const useToday = create<TodayState>((set, get) => ({
   bankComplete: false,
   streak: { current: 0, longest: 0 },
   dueCount: 0,
+  nudge: null,
   dayOffset: 0,
 
   load: () => {
     const dayOffset = readOffset();
     const today = todayKey(new Date(), dayOffset);
-    const seen = new Set(listProgress().map((p) => p.wordId));
+    const progress = listProgress();
+    const seen = new Set(progress.map((p) => p.wordId));
     const decision = decideToday(today, listDaily(), seen, allWords());
     if (decision.kind === 'carryOver') moveUnfinished(decision.from, today);
     if (decision.kind === 'new') assignWord(today, decision.wordId);
@@ -52,6 +58,7 @@ export const useToday = create<TodayState>((set, get) => ({
       bankComplete: decision.kind === 'bankComplete',
       streak: computeStreak(today, rows.filter((r) => r.completedAt != null).map((r) => r.localDate)),
       dueCount: countDue(today),
+      nudge: getWord(nudgeWordId(progress, wordsWithSentences()) ?? '') ?? null,
     });
   },
 

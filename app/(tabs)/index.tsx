@@ -1,3 +1,4 @@
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { router } from 'expo-router';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -74,6 +75,22 @@ export default function TodayScreen(): React.JSX.Element {
         </View>
       </View>
 
+      {s.nudge ? (
+        <View style={styles.nudge}>
+          <Ionicons name="pencil-outline" size={22} color={colors.accent} />
+          <Text style={[meta, { flex: 1, lineHeight: type.body * 1.5 }]}>
+            You haven&apos;t written a sentence with <Text style={{ fontFamily: fonts.serifItalic, color: colors.ink }}>{s.nudge.word}</Text> yet.{' '}
+            <Text
+              accessibilityRole="link"
+              onPress={() => s.nudge && router.push({ pathname: '/journal/edit', params: { wordId: s.nudge.id, source: 'manual' } })}
+              style={{ color: colors.accent, fontFamily: fonts.sansMedium }}
+            >
+              Write one
+            </Text>
+          </Text>
+        </View>
+      ) : null}
+
       {__DEV__ ? (
         <View style={styles.dev}>
           <Text style={meta}>Dev day offset: {s.dayOffset > 0 ? `+${s.dayOffset}` : s.dayOffset}</Text>
@@ -94,6 +111,7 @@ const styles = StyleSheet.create({
   primary: { minHeight: 52, borderRadius: 14, paddingHorizontal: 20, marginTop: 12, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   revRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12 },
   outline: { minHeight: 48, paddingHorizontal: 24, borderWidth: 1, borderRadius: 24, alignItems: 'center', justifyContent: 'center' },
+  nudge: { flexDirection: 'row', gap: 14, alignItems: 'flex-start', paddingHorizontal: 4 },
   dev: { flexDirection: 'row', alignItems: 'center', gap: 8, flexWrap: 'wrap' },
   devBtn: { minHeight: 44, minWidth: 44, paddingHorizontal: 12, borderWidth: 1, borderRadius: 10, alignItems: 'center', justifyContent: 'center' },
 });

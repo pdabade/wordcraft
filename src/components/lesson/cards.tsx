@@ -1,3 +1,4 @@
+import { router } from 'expo-router';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import type { WordEntry } from '@/src/content/types';
 import { useTheme } from '@/src/theme';
@@ -84,14 +85,12 @@ function YourTurn({ w }: { w: WordEntry }): React.JSX.Element {
   return (
     <>
       <Text style={t.definition}>{w.usageChallenge}</Text>
-      {/* Journal editor arrives in M4. */}
       <Pressable
-        disabled
         accessibilityRole="button"
-        accessibilityState={{ disabled: true }}
-        style={[styles.outline, { borderColor: t.colors.hairline }]}
+        onPress={() => router.push({ pathname: '/journal/edit', params: { wordId: w.id, source: 'lesson' } })}
+        style={[styles.outline, { borderColor: t.colors.accent }]}
       >
-        <Text style={[t.meta, { color: t.colors.muted }]}>Write it now</Text>
+        <Text style={[t.meta, { color: t.colors.accent }]}>Write it now</Text>
       </Pressable>
     </>
   );
