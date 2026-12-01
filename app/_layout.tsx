@@ -77,6 +77,7 @@ export default function RootLayout(): React.JSX.Element | null {
       <StatusBar style={isDark ? 'light' : 'dark'} />
       <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.ground } }}>
         <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="lesson/[wordId]" options={{ presentation: 'fullScreenModal' }} />
       </Stack>
     </>
   );

@@ -1,5 +1,88 @@
-import { Placeholder } from '@/src/components/ui/Placeholder';
+import { router } from 'expo-router';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { difficultyLabel } from '@/src/components/lesson/cards';
+import { useReloadOnFocus } from '@/src/components/ui/useReloadOnFocus';
+import { allWords } from '@/src/content';
+import { longDate } from '@/src/domain/dates';
+import { useToday } from '@/src/stores/today';
+import { useTheme } from '@/src/theme';
 
-export default function Screen(): React.JSX.Element {
-  return <Placeholder title="Today" />;
+export default function TodayScreen(): React.JSX.Element {
+  const { colors, fonts, type } = useTheme();
+  const insets = useSafeAreaInsets();
+  const s = useToday();
+  useReloadOnFocus(s.load);
+
+  const label = { color: colors.accent, fontFamily: fonts.sansSemiBold, fontSize: type.label, letterSpacing: type.labelTracking, textTransform: 'uppercase' as const };
+  const meta = { color: colors.muted, fontFamily: fonts.sans, fontSize: type.body };
+  const card = [styles.card, { backgroundColor: colors.surface, borderColor: colors.hairline }];
+  const w = s.word;
+  const subtitle = [w && `Word ${w.seq} of ${allWords().length}`, s.streak.current > 0 && `${s.streak.current}-day streak`].filter(Boolean).join(' · ');
+
+  return (
+    <ScrollView style={{ backgroundColor: colors.ground }} contentContainerStyle={[styles.root, { paddingTop: insets.top + 24 }]}>
+      <View>
+        <Text style={[label, { color: colors.muted }]}>{longDate(s.today)}</Text>
+        {subtitle ? <Text style={meta}>{subtitle}</Text> : null}
+      </View>
+
+      {w ? (
+        <View style={card}>
+          <Text style={label}>Today&apos;s word</Text>
+          <Text style={{ color: colors.ink, fontFamily: fonts.serifMedium, fontSize: type.word, lineHeight: type.word * 1.15 }}>{w.word}</Text>
+          <Text style={meta}>
+            {w.respelling} · {w.ipa}
+          </Text>
+          <Text style={meta}>
+            <Text style={{ fontFamily: fonts.serifItalic, fontSize: type.body + 2 }}>{w.partOfSpeech}</Text> · {difficultyLabel(w)}
+          </Text>
+          <View style={{ height: StyleSheet.hairlineWidth, backgroundColor: colors.hairline }} />
+          <Text style={{ color: colors.ink, fontFamily: fonts.serif, fontSize: type.definition, lineHeight: type.definition * 1.35 }}>
+            {w.definition}
+          </Text>
+          <Pressable
+            accessibilityRole="button"
+            onPress={() => router.push(`/lesson/${w.id}`)}
+            style={[styles.primary, { backgroundColor: colors.ink }]}
+          >
+            <Text style={{ color: colors.onInk, fontFamily: fonts.sansSemiBold, fontSize: type.body + 2 }}>
+              {s.completed ? 'Read again' : 'Begin lesson'}
+            </Text>
+            {s.completed ? null : <Text style={{ color: colors.onInk, fontFamily: fonts.sans, fontSize: type.body, opacity: 0.75 }}>5 min →</Text>}
+          </Pressable>
+        </View>
+      ) : (
+        <View style={card}>
+          <Text style={{ color: colors.ink, fontFamily: fonts.serifMedium, fontSize: type.title }}>Bank complete</Text>
+        </View>
+      )}
+
+      <View style={card}>
+        <Text style={[label, { color: colors.muted }]}>Revision</Text>
+        <Text style={{ color: colors.ink, fontFamily: fonts.serif, fontSize: type.title - 6 }}>
+          {s.dueCount} {s.dueCount === 1 ? 'word' : 'words'} due
+        </Text>
+      </View>
+
+      {__DEV__ ? (
+        <View style={styles.dev}>
+          <Text style={meta}>Dev day offset: {s.dayOffset > 0 ? `+${s.dayOffset}` : s.dayOffset}</Text>
+          {([['−1', -1], ['+1', 1], ['Reset', null]] as const).map(([t, d]) => (
+            <Pressable key={t} accessibilityRole="button" onPress={() => s.shiftDay(d)} style={[styles.devBtn, { borderColor: colors.hairline }]}>
+              <Text style={meta}>{t}</Text>
+            </Pressable>
+          ))}
+        </View>
+      ) : null}
+    </ScrollView>
+  );
 }
+
+const styles = StyleSheet.create({
+  root: { padding: 24, gap: 20 },
+  card: { borderWidth: 1, borderRadius: 20, padding: 24, gap: 10 },
+  primary: { minHeight: 52, borderRadius: 14, paddingHorizontal: 20, marginTop: 12, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  dev: { flexDirection: 'row', alignItems: 'center', gap: 8, flexWrap: 'wrap' },
+  devBtn: { minHeight: 44, minWidth: 44, paddingHorizontal: 12, borderWidth: 1, borderRadius: 10, alignItems: 'center', justifyContent: 'center' },
+});
