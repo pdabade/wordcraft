@@ -1,4 +1,5 @@
 import type { LocalDate } from '@/src/domain/dates';
+import type { Progress } from '@/src/domain/srs';
 import { getDb } from '../client';
 
 export interface ProgressRow {
@@ -17,4 +18,16 @@ export function listProgress(): ProgressRow[] {
 
 export function countDue(today: LocalDate): number {
   return getDb().getFirstSync<{ n: number }>('SELECT COUNT(*) AS n FROM word_progress WHERE due_on <= ?', today)?.n ?? 0;
+}
+
+export type FullProgress = ProgressRow & Progress;
+
+/** Words due on or before today, with everything the SRS needs. */
+export function listDueProgress(today: LocalDate): FullProgress[] {
+  return getDb().getAllSync<FullProgress>(
+    `SELECT word_id AS wordId, level, step, due_on AS dueOn, introduced_on AS introducedOn, mastered_on AS masteredOn,
+            review_count AS reviewCount, lapse_count AS lapseCount
+     FROM word_progress WHERE due_on <= ?`,
+    today,
+  );
 }

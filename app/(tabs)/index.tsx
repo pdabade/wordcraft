@@ -59,10 +59,19 @@ export default function TodayScreen(): React.JSX.Element {
       )}
 
       <View style={card}>
-        <Text style={[label, { color: colors.muted }]}>Revision</Text>
-        <Text style={{ color: colors.ink, fontFamily: fonts.serif, fontSize: type.title - 6 }}>
-          {s.dueCount} {s.dueCount === 1 ? 'word' : 'words'} due
-        </Text>
+        <View style={styles.revRow}>
+          <View style={{ gap: 4 }}>
+            <Text style={[label, { color: colors.muted }]}>Revision</Text>
+            <Text style={{ color: colors.ink, fontFamily: fonts.serif, fontSize: type.title - 6 }}>
+              {s.dueCount} {s.dueCount === 1 ? 'word' : 'words'} due
+            </Text>
+          </View>
+          {s.dueCount > 0 ? (
+            <Pressable accessibilityRole="button" onPress={() => router.push('/review/session')} style={[styles.outline, { borderColor: colors.accent }]}>
+              <Text style={{ color: colors.accent, fontFamily: fonts.sansMedium, fontSize: type.body + 2 }}>Start</Text>
+            </Pressable>
+          ) : null}
+        </View>
       </View>
 
       {__DEV__ ? (
@@ -83,6 +92,8 @@ const styles = StyleSheet.create({
   root: { padding: 24, gap: 20 },
   card: { borderWidth: 1, borderRadius: 20, padding: 24, gap: 10 },
   primary: { minHeight: 52, borderRadius: 14, paddingHorizontal: 20, marginTop: 12, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  revRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12 },
+  outline: { minHeight: 48, paddingHorizontal: 24, borderWidth: 1, borderRadius: 24, alignItems: 'center', justifyContent: 'center' },
   dev: { flexDirection: 'row', alignItems: 'center', gap: 8, flexWrap: 'wrap' },
   devBtn: { minHeight: 44, minWidth: 44, paddingHorizontal: 12, borderWidth: 1, borderRadius: 10, alignItems: 'center', justifyContent: 'center' },
 });
