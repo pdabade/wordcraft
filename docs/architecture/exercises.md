@@ -20,3 +20,4 @@
 - Does not move the review ladder. Missed words are listed under "Revise these" and their `due_on` is pulled to tomorrow.
 - Each retake is a new `challenge_attempt` for the same `week_key`. Progress shows best and latest per week.
 - Hidden until at least 5 words are introduced.
+- Empty pool (no word from the last 7 days and no Forgot): Progress shows "No new words this week. Learn a word to unlock the challenge." instead of Start; the challenge screen, if opened anyway, shows "Nothing to quiz this week." with Close.

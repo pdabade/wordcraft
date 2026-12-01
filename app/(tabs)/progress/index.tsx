@@ -105,9 +105,13 @@ export default function ProgressScreen(): React.JSX.Element {
               <Text style={meta}>Not taken yet</Text>
             )}
             <View style={styles.actions}>
-              <Pressable accessibilityRole="button" onPress={() => router.push('/challenge')} style={[styles.pill, { backgroundColor: colors.ink }]}>
-                <Text style={{ color: colors.onInk, fontFamily: fonts.sansSemiBold, fontSize: type.body + 1 }}>{w ? 'Retake' : 'Start'}</Text>
-              </Pressable>
+              {p.challengeEmpty ? (
+                <Text style={[meta, { flex: 1 }]}>No new words this week. Learn a word to unlock the challenge.</Text>
+              ) : (
+                <Pressable accessibilityRole="button" onPress={() => router.push('/challenge')} style={[styles.pill, { backgroundColor: colors.ink }]}>
+                  <Text style={{ color: colors.onInk, fontFamily: fonts.sansSemiBold, fontSize: type.body + 1 }}>{w ? 'Retake' : 'Start'}</Text>
+                </Pressable>
+              )}
               {p.weeks.length ? (
                 <Pressable accessibilityRole="button" onPress={() => router.push('/progress/weeks')} style={styles.link}>
                   <Text style={{ color: colors.accent, fontFamily: fonts.sansMedium, fontSize: type.body + 1 }}>Past weeks</Text>

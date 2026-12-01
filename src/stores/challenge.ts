@@ -61,5 +61,5 @@ export const useChallenge = create<ChallengeState>((set, get) => ({
     set({ result });
   },
 
-  reset: () => set(empty),
+  reset: () => set({ ...empty, today: '' }),
 }));

@@ -1,4 +1,4 @@
-import { buildPool, planQuestions, scoreAnswers, summariseWeeks, type Attempt } from '@/src/domain/challenge';
+import { buildPool, hasChallengePool, planQuestions, scoreAnswers, summariseWeeks, type Attempt } from '@/src/domain/challenge';
 
 const T = '2026-12-07';
 
@@ -79,5 +79,18 @@ describe('scoring', () => {
       ['2026-W50', 5, 5],
       ['2026-W49', 8, 7],
     ]);
+  });
+});
+
+describe('hasChallengePool', () => {
+  it('is false when every word is older than 7 days and nothing was forgotten', () => {
+    expect(hasChallengePool(T, [{ wordId: 'a', introducedOn: '2026-11-30' }], [])).toBe(false);
+  });
+  it('is true with one Forgot word', () => {
+    expect(hasChallengePool(T, [{ wordId: 'a', introducedOn: '2026-11-30' }], ['a'])).toBe(true);
+  });
+  it('includes today - 6 and excludes today - 7', () => {
+    expect(hasChallengePool(T, [{ wordId: 'a', introducedOn: '2026-12-01' }], [])).toBe(true);
+    expect(hasChallengePool(T, [{ wordId: 'a', introducedOn: '2026-11-30' }], [])).toBe(false);
   });
 });

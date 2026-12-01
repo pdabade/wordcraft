@@ -53,7 +53,16 @@ export default function ChallengeScreen(): React.JSX.Element {
   }
 
   const q = s.questions[s.index];
-  if (!q) return <View style={{ flex: 1, backgroundColor: colors.ground }} />;
+  // Blank until start() has run for today, so the empty message never flashes.
+  if (!q && s.today !== today) return <View style={{ flex: 1, backgroundColor: colors.ground }} />;
+  if (!q) {
+    return (
+      <View style={[styles.center, { backgroundColor: colors.ground, paddingTop: insets.top, paddingBottom: insets.bottom + 12 }]}>
+        <Text style={{ color: colors.muted, fontFamily: fonts.sans, fontSize: type.body + 1, textAlign: 'center' }}>Nothing to quiz this week.</Text>
+        <View style={{ alignSelf: 'stretch' }}>{primary('Close', close)}</View>
+      </View>
+    );
+  }
   const italic = { fontFamily: fonts.serifItalic };
 
   return (

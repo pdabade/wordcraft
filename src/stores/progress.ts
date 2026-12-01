@@ -1,9 +1,9 @@
 import { create } from 'zustand';
-import { allWords } from '@/src/content';
+import { allWords, getWord } from '@/src/content';
 import { listAttempts, missedWords } from '@/src/db/repos/challenge';
 import { listDaily } from '@/src/db/repos/daily';
-import { countDue, listProgress } from '@/src/db/repos/progress';
-import { MIN_INTRODUCED, summariseWeeks, type WeekSummary } from '@/src/domain/challenge';
+import { countDue, listProgress, recentForgotIds } from '@/src/db/repos/progress';
+import { hasChallengePool, MIN_INTRODUCED, summariseWeeks, type WeekSummary } from '@/src/domain/challenge';
 import { lastDays, levelCounts, type DayDot } from '@/src/domain/dashboard';
 import { isoWeekKey, type LocalDate } from '@/src/domain/dates';
 import { runwayWarning } from '@/src/domain/runway';
@@ -17,6 +17,8 @@ interface ProgressState {
   days: DayDot[];
   weekKey: string;
   canChallenge: boolean;
+  /** Enough words overall, but none from the last 7 days and no Forgot: nothing to quiz. */
+  challengeEmpty: boolean;
   thisWeek: WeekSummary | null;
   /** Missed words of this week's latest attempt. */
   reviseThese: string[];
@@ -34,6 +36,7 @@ export const useProgress = create<ProgressState>((set) => ({
   days: [],
   weekKey: '',
   canChallenge: false,
+  challengeEmpty: false,
   thisWeek: null,
   reviseThese: [],
   runway: null,
@@ -54,6 +57,8 @@ export const useProgress = create<ProgressState>((set) => ({
       days: lastDays(today, completed),
       weekKey,
       canChallenge: progress.length >= MIN_INTRODUCED,
+      // Same content filter as useChallenge.start, so both agree on the pool.
+      challengeEmpty: !hasChallengePool(today, progress.filter((p) => getWord(p.wordId)), recentForgotIds().filter((id) => getWord(id))),
       thisWeek,
       reviseThese: thisWeek ? missedWords(thisWeek.latest.id) : [],
       weeks,

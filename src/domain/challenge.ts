@@ -24,6 +24,15 @@ export function buildPool(
   return [...weak, ...recent];
 }
 
+/** False when no word qualifies this week, so the challenge would have no questions. */
+export function hasChallengePool(
+  today: LocalDate,
+  progress: readonly { wordId: string; introducedOn: LocalDate }[],
+  recentForgot: readonly string[],
+): boolean {
+  return buildPool(today, progress, recentForgot).length > 0;
+}
+
 export interface PlannedQuestion {
   wordId: string;
   exercise: ChallengeExercise;
