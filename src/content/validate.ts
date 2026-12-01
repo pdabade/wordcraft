@@ -11,6 +11,8 @@ const DIFFICULTIES = ['intermediate', 'advanced', 'very_advanced'];
 
 const filled = (s: unknown): boolean => typeof s === 'string' && s.trim().length > 0;
 const wordCount = (s: string): number => s.trim().split(/\s+/).length;
+const escape = (s: string): string => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const usesForm = (text: string, form: string): boolean => new RegExp(`\\b${escape(form)}\\b`, 'i').test(text);
 
 function checkEntry(w: WordEntry): string[] {
   const errs: string[] = [];
@@ -26,6 +28,11 @@ function checkEntry(w: WordEntry): string[] {
     if (n < 60 || n > 120) errs.push(`story has ${n} words (needs 60-120)`);
   }
   if (Array.isArray(w.examples) && (w.examples.length < 2 || w.examples.length > 3)) errs.push('needs 2-3 examples');
+  if (filled(w.id) && !/^[a-z]+(-[a-z]+)*$/.test(w.id)) errs.push(`id "${w.id}" must be a lowercase slug`);
+  const forms = Array.isArray(w.forms) ? w.forms : [];
+  for (const [i, e] of (Array.isArray(w.examples) ? w.examples : []).entries()) {
+    if (!forms.some((f) => usesForm(e, f))) errs.push(`example ${i + 1} does not use the word or one of its forms`);
+  }
 
   const ex = w.exercises;
   if (!ex) return [...errs, 'exercises is missing'];
@@ -57,6 +64,9 @@ export function validateContent(file: ContentFile): string[] {
     errs.push(...checkEntry(w).map((e) => `${label}: ${e}`));
   }
   const ordered = [...file.words].sort((a, b) => a.seq - b.seq);
+  ordered.forEach((w, i) => {
+    if (w.seq !== i + 1) errs.push(`seq must run 1..${ordered.length} with no gaps; position ${i + 1} has seq ${w.seq}`);
+  });
   for (let i = 2; i < ordered.length; i++) {
     const [a, b, c] = [ordered[i - 2], ordered[i - 1], ordered[i]];
     if (a.difficulty === b.difficulty && b.difficulty === c.difficulty) {

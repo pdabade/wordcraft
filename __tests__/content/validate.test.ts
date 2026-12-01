@@ -49,7 +49,22 @@ describe('validateContent', () => {
 
   it('rejects the same difficulty three times in a row, by seq', () => {
     const w = (id: string, seq: number, difficulty: WordEntry['difficulty']): WordEntry => entry({ id, seq, difficulty });
-    expect(check(w('a', 1, 'advanced'), w('b', 2, 'advanced'), w('c', 4, 'intermediate'))).toEqual([]);
+    expect(check(w('a', 1, 'advanced'), w('b', 2, 'advanced'), w('c', 3, 'intermediate'))).toEqual([]);
     expect(check(w('c', 3, 'advanced'), w('a', 1, 'advanced'), w('b', 2, 'advanced')).join()).toMatch(/three times in a row/);
+  });
+
+  it('requires a lowercase slug id', () => {
+    expect(check(entry({ id: 'Laconic' })).join()).toMatch(/lowercase slug/);
+    expect(check(entry({ id: 'two words' })).join()).toMatch(/lowercase slug/);
+  });
+
+  it('requires seq to run 1..n with no gaps', () => {
+    expect(check(entry({ seq: 2 })).join()).toMatch(/no gaps/);
+  });
+
+  it('requires each example to use the word or a form, as a whole word', () => {
+    expect(check(entry({ examples: ['She replied laconically.', 'A short reply.'] })).join()).toMatch(/example 2 does not use/);
+    expect(check(entry({ examples: ['LACONIC, he was.', 'He spoke laconically.'] }))).toEqual([]);
+    expect(check(entry({ forms: ['laconic'], examples: ['laconicism', 'laconic'] }, { clozes: [{ sentence: 'a ___', answer: 'laconic' }] })).join()).toMatch(/example 1/);
   });
 });

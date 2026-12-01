@@ -38,7 +38,8 @@
     "test": "jest && npm run validate:content",
     "typecheck": "tsc --noEmit",
     "lint": "expo lint",
-    "validate:content": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-content.ts"
+    "validate:content": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-content.ts",
+    "print:lessons": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/print-lessons.ts"
   },
   "private": true,
   "jest": {

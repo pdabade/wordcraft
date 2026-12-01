@@ -5,7 +5,10 @@
       "id": "laconic",
       "seq": 1,
       "word": "laconic",
-      "forms": ["laconic", "laconically"],
+      "forms": [
+        "laconic",
+        "laconically"
+      ],
       "ipa": "/ləˈkɒnɪk/",
       "respelling": "luh-KON-ik",
       "partOfSpeech": "adjective",
@@ -19,26 +22,50 @@
         "Her laconic reply, 'Noted,' told us the matter was closed.",
         "The coach was laconic in interviews but animated in the dressing room."
       ],
-      "synonyms": ["terse", "succinct", "pithy"],
-      "antonyms": ["verbose", "garrulous", "long-winded"],
+      "synonyms": [
+        "terse",
+        "succinct",
+        "pithy"
+      ],
+      "antonyms": [
+        "verbose",
+        "garrulous",
+        "long-winded"
+      ],
       "commonMistakes": [
         "Using it to mean shy or quiet: a laconic person may speak readily, just briefly.",
         "Using it for written length alone without the sense of deliberate economy."
       ],
       "usageChallenge": "Describe someone you know whose short replies say more than long ones would.",
       "exercises": {
-        "meaningDistractors": ["Lazy and slow to act", "Sad and withdrawn", "Sharply sarcastic"],
+        "meaningDistractors": [
+          "Lazy and slow to act",
+          "Sad and withdrawn",
+          "Sharply sarcastic"
+        ],
         "contextCorrect": [
           "His laconic text, 'On my way,' was all the apology we were going to get.",
           "The general's laconic orders left no room for misunderstanding."
         ],
         "contextIncorrect": [
-          { "sentence": "He was too laconic to attend the party.", "why": "Laconic describes speech, not shyness." },
-          { "sentence": "After the long hike she felt laconic and went straight to bed.", "why": "Laconic is about using few words, not about feeling tired." }
+          {
+            "sentence": "He was too laconic to attend the party.",
+            "why": "Laconic describes speech, not shyness."
+          },
+          {
+            "sentence": "After the long hike she felt laconic and went straight to bed.",
+            "why": "Laconic is about using few words, not about feeling tired."
+          }
         ],
         "clozes": [
-          { "sentence": "Asked how the exam went, he answered ___: 'Done.'", "answer": "laconically" },
-          { "sentence": "Her ___ review of the film was just three words long.", "answer": "laconic" }
+          {
+            "sentence": "Asked how the exam went, he answered ___: 'Done.'",
+            "answer": "laconically"
+          },
+          {
+            "sentence": "Her ___ review of the film was just three words long.",
+            "answer": "laconic"
+          }
         ]
       }
     },
@@ -46,7 +73,13 @@
       "id": "equivocate",
       "seq": 2,
       "word": "equivocate",
-      "forms": ["equivocate", "equivocates", "equivocated", "equivocating", "equivocation"],
+      "forms": [
+        "equivocate",
+        "equivocates",
+        "equivocated",
+        "equivocating",
+        "equivocation"
+      ],
       "ipa": "/ɪˈkwɪvəkeɪt/",
       "respelling": "ih-KWIV-uh-kayt",
       "partOfSpeech": "verb",
@@ -60,8 +93,15 @@
         "When asked whether she would run again, the senator equivocated for five minutes.",
         "Stop equivocating and tell me whether the report will be ready on Friday."
       ],
-      "synonyms": ["prevaricate", "hedge", "waffle"],
-      "antonyms": ["commit", "state plainly"],
+      "synonyms": [
+        "prevaricate",
+        "hedge",
+        "waffle"
+      ],
+      "antonyms": [
+        "commit",
+        "state plainly"
+      ],
       "commonMistakes": [
         "Using it to mean simply hesitate or be undecided: equivocating means speaking vaguely on purpose to avoid a clear answer.",
         "Confusing it with equate (to treat as equal)."
@@ -78,12 +118,1967 @@
           "His equivocation about the budget made the board suspicious."
         ],
         "contextIncorrect": [
-          { "sentence": "She equivocated between the red and blue dress for an hour.", "why": "Choosing slowly is hesitating; equivocating is about evasive language." },
-          { "sentence": "The new law equivocates men and women in the workplace.", "why": "This confuses it with equate; equivocate is not about making things equal." }
+          {
+            "sentence": "She equivocated between the red and blue dress for an hour.",
+            "why": "Choosing slowly is hesitating; equivocating is about evasive language."
+          },
+          {
+            "sentence": "The new law equivocates men and women in the workplace.",
+            "why": "This confuses it with equate; equivocate is not about making things equal."
+          }
         ],
         "clozes": [
-          { "sentence": "Pressed for a yes or no, the minister continued to ___.", "answer": "equivocate" },
-          { "sentence": "After years of ___, the company finally admitted the fault.", "answer": "equivocation" }
+          {
+            "sentence": "Pressed for a yes or no, the minister continued to ___.",
+            "answer": "equivocate"
+          },
+          {
+            "sentence": "After years of ___, the company finally admitted the fault.",
+            "answer": "equivocation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ephemeral",
+      "seq": 3,
+      "word": "ephemeral",
+      "forms": [
+        "ephemeral",
+        "ephemerally"
+      ],
+      "ipa": "/ɪˈfɛmərəl/",
+      "respelling": "ih-FEM-uh-rul",
+      "partOfSpeech": "adjective",
+      "difficulty": "intermediate",
+      "definition": "Lasting for a very short time.",
+      "simpleExplanation": "Something ephemeral is here today and gone tomorrow.",
+      "story": "Mayflies spend months, sometimes years, as larvae in rivers and lakes. Then they emerge, take wing, mate and die, many of them within a day or two. Their scientific order is Ephemeroptera, from the same Greek root as ephemeral: ephēmeros, 'lasting only a day'. Anyone who has watched a cloud of mayflies dancing above the water at dusk has seen something that will not be there the next evening. That brief, beautiful, vanishing quality is what ephemeral describes.",
+      "etymology": "From Greek ephēmeros, 'lasting only a day', from epi 'on' + hēmera 'day'.",
+      "mnemonic": "Hear 'a FEW MERe hours' inside e-PHEMER-al: that is all it lasts.",
+      "examples": [
+        "Social media fame is often ephemeral.",
+        "The beauty of cherry blossoms is ephemeral, which is partly why crowds gather to see them."
+      ],
+      "synonyms": [
+        "fleeting",
+        "transient",
+        "short-lived"
+      ],
+      "antonyms": [
+        "permanent",
+        "enduring",
+        "lasting"
+      ],
+      "commonMistakes": [
+        "Using it to mean light or delicate: that is 'ethereal'. Ephemeral is about time.",
+        "Using it as a singular noun ('an ephemeral'). The related noun 'ephemera' means throwaway printed items such as tickets and posters."
+      ],
+      "usageChallenge": "Write about something in your life that felt important but turned out to be ephemeral.",
+      "exercises": {
+        "meaningDistractors": [
+          "Light and delicate, like air",
+          "Relating to the sky or heavens",
+          "Spreading quickly from person to person"
+        ],
+        "contextCorrect": [
+          "The ephemeral joy of a new phone fades by the first software update.",
+          "Street chalk art is ephemeral; the next rain washes it away."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The ancient fortress has stood, ephemeral, for eight centuries.",
+            "why": "Ephemeral means short-lived; eight centuries is the opposite."
+          },
+          {
+            "sentence": "She wore an ephemeral silk scarf that floated in the breeze.",
+            "why": "Ephemeral is about how long something lasts, not how light it is; 'ethereal' fits."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "The rainbow was ___, gone before anyone found a camera.",
+            "answer": "ephemeral"
+          },
+          {
+            "sentence": "Online trends are often ___ and forgotten within a week.",
+            "answer": "ephemeral"
+          }
+        ]
+      }
+    },
+    {
+      "id": "obdurate",
+      "seq": 4,
+      "word": "obdurate",
+      "forms": [
+        "obdurate",
+        "obdurately",
+        "obduracy"
+      ],
+      "ipa": "/ˈɒbdjʊrət/",
+      "respelling": "OB-dyuh-rut",
+      "partOfSpeech": "adjective",
+      "difficulty": "very_advanced",
+      "definition": "Stubbornly refusing to change one's opinion or course of action, especially in the face of appeals.",
+      "simpleExplanation": "Someone obdurate has made up their mind, and no plea will soften it.",
+      "story": "Imagine the residents of a crumbling building writing to their landlord about a broken lift. They send photographs, then a petition with forty signatures, then a letter from a doctor about an elderly tenant on the sixth floor who can no longer go out. Each time the reply is the same two lines: no repairs are planned this year. In their meeting notes the tenants describe him with one word, obdurate: hardened, unmoved, impossible to soften however strong the case.",
+      "etymology": "From Latin obduratus, from obdurare 'to harden', from ob- (intensive) + durus 'hard'. Durable comes from the same root.",
+      "mnemonic": "OB-DUR-ate: 'OBviously DURable': their position is as hard and lasting as stone.",
+      "examples": [
+        "Despite the evidence, the committee remained obdurate.",
+        "She was obdurate in her refusal to apologise."
+      ],
+      "synonyms": [
+        "unyielding",
+        "inflexible",
+        "hard-hearted"
+      ],
+      "antonyms": [
+        "amenable",
+        "compliant",
+        "persuadable"
+      ],
+      "commonMistakes": [
+        "Using it for physically hard or long-lasting things: in modern use it describes people and attitudes. For objects, use 'durable'.",
+        "Treating it as a mild word for stubborn: obdurate is stronger and suggests coldness to appeals or feelings."
+      ],
+      "usageChallenge": "Describe a time you met an obdurate refusal and how you responded.",
+      "exercises": {
+        "meaningDistractors": [
+          "Easily confused or misled",
+          "Lasting a long time without wearing out",
+          "Openly rude and disrespectful"
+        ],
+        "contextCorrect": [
+          "The obdurate official would not extend the deadline, even for a family emergency.",
+          "Faced with an obdurate board, the founders took their idea elsewhere."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "These obdurate boots will last you ten years.",
+            "why": "Obdurate describes a stubborn attitude, not long-lasting objects; 'durable' fits."
+          },
+          {
+            "sentence": "He was obdurate and agreed to every change we suggested.",
+            "why": "Agreeing to every change is the opposite of obdurate."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "No matter how we pleaded, the referee remained ___.",
+            "answer": "obdurate"
+          },
+          {
+            "sentence": "Her ___ ended any hope of a quick settlement.",
+            "answer": "obduracy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sanguine",
+      "seq": 5,
+      "word": "sanguine",
+      "forms": [
+        "sanguine",
+        "sanguinely"
+      ],
+      "ipa": "/ˈsæŋɡwɪn/",
+      "respelling": "SANG-gwin",
+      "partOfSpeech": "adjective",
+      "difficulty": "advanced",
+      "definition": "Optimistic or positive, especially in a difficult or uncertain situation.",
+      "simpleExplanation": "If you are sanguine, you expect things to turn out well.",
+      "story": "Medieval doctors believed the body held four fluids, or humours: blood, phlegm, yellow bile and black bile. The balance between them was thought to shape a person's temperament. Someone with plenty of blood, sanguis in Latin, was called sanguine: ruddy-cheeked, cheerful and confident. Phlegmatic people were calm, choleric ones quick to anger, and melancholic ones gloomy. The medicine was wrong, but the words survived, and sanguine still means cheerfully hopeful about how things will turn out.",
+      "etymology": "From Latin sanguineus 'of blood', from sanguis 'blood', through the medieval theory of the four humours.",
+      "mnemonic": "SANGUINE sounds like 'sang, win!': you sing because you are sure you will win.",
+      "examples": [
+        "The coach was sanguine about the team's chances despite two injuries.",
+        "Investors are less sanguine about the economy this year."
+      ],
+      "synonyms": [
+        "optimistic",
+        "hopeful",
+        "confident"
+      ],
+      "antonyms": [
+        "pessimistic",
+        "despondent",
+        "gloomy"
+      ],
+      "commonMistakes": [
+        "Confusing it with 'sanguinary', which means bloodthirsty or involving bloodshed.",
+        "Using it for plain happiness: sanguine is specifically about expecting a good outcome."
+      ],
+      "usageChallenge": "Write about something you are sanguine about this year, and why.",
+      "exercises": {
+        "meaningDistractors": [
+          "Bloodthirsty and violent",
+          "Deeply sad and mournful",
+          "Calm and slow to react"
+        ],
+        "contextCorrect": [
+          "Despite the delays, the engineers remained sanguine about launching on time.",
+          "I am not as sanguine as you are that the landlord will return our deposit."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The sanguine dictator ordered troops to fire on the protesters.",
+            "why": "Bloodthirsty is 'sanguinary'; sanguine means optimistic."
+          },
+          {
+            "sentence": "After the funeral she sat alone, sanguine and tearful.",
+            "why": "Sanguine means hopeful, not sad."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "Few analysts are ___ about a quick recovery.",
+            "answer": "sanguine"
+          },
+          {
+            "sentence": "She took a ___ view of the setback and started planning again.",
+            "answer": "sanguine"
+          }
+        ]
+      }
+    },
+    {
+      "id": "perfunctory",
+      "seq": 6,
+      "word": "perfunctory",
+      "forms": [
+        "perfunctory",
+        "perfunctorily"
+      ],
+      "ipa": "/pəˈfʌŋktəri/",
+      "respelling": "puh-FUNK-tuh-ree",
+      "partOfSpeech": "adjective",
+      "difficulty": "intermediate",
+      "definition": "Carried out with minimal effort or care, as a routine duty.",
+      "simpleExplanation": "A perfunctory action is done only because it has to be, without real interest.",
+      "story": "On her first day at a new office, Meera got a perfunctory welcome. Her manager glanced up from his screen, said 'Great to have you', and pointed to a desk. Her access card had her name spelled wrong. The induction slides had not been updated in four years. Nothing was unkind, but nothing was meant either. A month later a colleague brought her a coffee and asked how she was really finding it, and the difference between going through the motions and caring felt enormous.",
+      "etymology": "From Late Latin perfunctorius 'done for form's sake, careless', from perfungi 'to get through, discharge', from per 'through' + fungi 'to perform'.",
+      "mnemonic": "PERFUNCTORY: done 'PER FUNCTION' and nothing more, just to tick the box.",
+      "examples": [
+        "He gave the documents a perfunctory glance and signed.",
+        "The apology felt perfunctory, as if it had been read from a card."
+      ],
+      "synonyms": [
+        "cursory",
+        "token",
+        "half-hearted"
+      ],
+      "antonyms": [
+        "thorough",
+        "careful",
+        "wholehearted"
+      ],
+      "commonMistakes": [
+        "Using it to mean quick but careful: perfunctory always implies a lack of real attention or care.",
+        "Confusing it with 'functional' because of the sound: it describes effort and attitude, not whether something works."
+      ],
+      "usageChallenge": "Write about a perfunctory gesture that told you more than words would have.",
+      "exercises": {
+        "meaningDistractors": [
+          "Done with great precision",
+          "Working exactly as intended",
+          "Delivered with strong emotion"
+        ],
+        "contextCorrect": [
+          "The inspector's perfunctory check missed the cracked pipe.",
+          "After a perfunctory nod to the audience, the speaker launched into his slides."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "Her perfunctory research uncovered every source on the topic.",
+            "why": "Perfunctory means minimal and careless, so it cannot be thorough."
+          },
+          {
+            "sentence": "The machine is perfunctory now that the new part is fitted.",
+            "why": "That means 'functional'; perfunctory describes effort and attitude."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "The nurse gave a ___ smile and moved on to the next patient.",
+            "answer": "perfunctory"
+          },
+          {
+            "sentence": "He answered the questions ___, clearly eager to leave.",
+            "answer": "perfunctorily"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quixotic",
+      "seq": 7,
+      "word": "quixotic",
+      "forms": [
+        "quixotic",
+        "quixotically"
+      ],
+      "ipa": "/kwɪkˈsɒtɪk/",
+      "respelling": "kwik-SOT-ik",
+      "partOfSpeech": "adjective",
+      "difficulty": "advanced",
+      "definition": "Extremely idealistic; noble or romantic but unrealistic and impractical.",
+      "simpleExplanation": "A quixotic plan is admirable in spirit but very unlikely to work.",
+      "story": "In 1605 Miguel de Cervantes published the first part of Don Quixote. Its hero, an ageing gentleman who has read too many tales of chivalry, declares himself a knight and rides out to right the world's wrongs. In the most famous scene he charges a row of windmills, convinced they are giants, and is thrown from his horse by a turning sail. Readers have never quite decided whether to laugh at him or admire him, and quixotic keeps both: noble, and hopelessly impractical.",
+      "etymology": "From Don Quixote, the hero of Miguel de Cervantes's novel, published in two parts in 1605 and 1615.",
+      "mnemonic": "QUIXOTIC = Don QUIXOTE charging the windmills: brave, idealistic and doomed.",
+      "examples": [
+        "His quixotic campaign to ban advertising from the city won admirers but no votes.",
+        "It was a quixotic attempt to read every book in the library."
+      ],
+      "synonyms": [
+        "idealistic",
+        "impractical",
+        "romantic"
+      ],
+      "antonyms": [
+        "pragmatic",
+        "realistic",
+        "practical"
+      ],
+      "commonMistakes": [
+        "Using it to mean simply odd or eccentric: quixotic implies a noble but unrealistic ideal.",
+        "Pronouncing it like the Spanish name (key-HO-tic): in English it is usually kwik-SOT-ik."
+      ],
+      "usageChallenge": "Describe a quixotic goal that you or someone you know once pursued.",
+      "exercises": {
+        "meaningDistractors": [
+          "Quick-tempered and impatient",
+          "Mysterious and hard to understand",
+          "Cautious and careful with money"
+        ],
+        "contextCorrect": [
+          "Rebuilding the village library alone seemed quixotic, yet she raised the money in a year.",
+          "Critics called the plan to ban cars from the whole city quixotic."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The quixotic investor only ever chose low-risk government bonds.",
+            "why": "Choosing safe bonds is cautious and practical, the opposite of quixotic."
+          },
+          {
+            "sentence": "He has a quixotic temper and shouts at the slightest thing.",
+            "why": "Quixotic is about unrealistic idealism, not anger."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "Her ___ dream was to plant a tree for every person in the city.",
+            "answer": "quixotic"
+          },
+          {
+            "sentence": "Many dismissed the one-man protest as a ___ gesture.",
+            "answer": "quixotic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pusillanimous",
+      "seq": 8,
+      "word": "pusillanimous",
+      "forms": [
+        "pusillanimous",
+        "pusillanimously",
+        "pusillanimity"
+      ],
+      "ipa": "/ˌpjuːsɪˈlænɪməs/",
+      "respelling": "pyoo-sih-LAN-ih-mus",
+      "partOfSpeech": "adjective",
+      "difficulty": "very_advanced",
+      "definition": "Showing a lack of courage or determination; timid and cowardly.",
+      "simpleExplanation": "A pusillanimous person is too fearful to stand up for anything.",
+      "story": "Latin gives English two words built on animus, 'spirit'. Put magnus, 'great', in front and you get magnanimous: big-hearted and generous. Put pusillus, 'very small', in front and you get pusillanimous: small-spirited and cowardly. Picture two senior colleagues watching a manager humiliate a junior in a meeting. The first speaks up, and later accepts the manager's apology graciously. The second stares at his laptop, says nothing, and afterwards explains it wasn't his place. One is magnanimous; the other, pusillanimous.",
+      "etymology": "From Late Latin pusillanimis, from pusillus 'very small' + animus 'spirit, mind'. It is the structural opposite of magnanimous.",
+      "mnemonic": "Small spirit versus great spirit: PUSILL-animous is the tiny-souled opposite of MAGN-animous.",
+      "examples": [
+        "The board's pusillanimous response to the scandal angered staff.",
+        "It would be pusillanimous to drop the story just because the minister complained."
+      ],
+      "synonyms": [
+        "cowardly",
+        "timid",
+        "faint-hearted"
+      ],
+      "antonyms": [
+        "courageous",
+        "bold",
+        "valiant"
+      ],
+      "commonMistakes": [
+        "Using it for physical smallness: it is about lack of courage, not size.",
+        "Assuming it is linked to 'pus' or illness: it comes from Latin for 'small spirit'."
+      ],
+      "usageChallenge": "Write about a moment when you chose not to be pusillanimous.",
+      "exercises": {
+        "meaningDistractors": [
+          "Generous and forgiving",
+          "Sickly and weak in body",
+          "Proud and arrogant"
+        ],
+        "contextCorrect": [
+          "The editor's pusillanimous decision to bury the report let the fraud continue.",
+          "History rarely remembers pusillanimous leaders kindly."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The pusillanimous puppy fitted easily into her handbag.",
+            "why": "Pusillanimous means cowardly, not physically small."
+          },
+          {
+            "sentence": "His pusillanimous gift of a new car stunned the whole family.",
+            "why": "A big, generous gift is magnanimous, not pusillanimous."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "Refusing to defend his own staff was a ___ act.",
+            "answer": "pusillanimous"
+          },
+          {
+            "sentence": "The senator was accused of ___ for staying silent.",
+            "answer": "pusillanimity"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mitigate",
+      "seq": 9,
+      "word": "mitigate",
+      "forms": [
+        "mitigate",
+        "mitigates",
+        "mitigated",
+        "mitigating",
+        "mitigation"
+      ],
+      "ipa": "/ˈmɪtɪɡeɪt/",
+      "respelling": "MIT-ih-gayt",
+      "partOfSpeech": "verb",
+      "difficulty": "intermediate",
+      "definition": "To make something bad less severe, serious or painful.",
+      "simpleExplanation": "To mitigate a problem is to soften its impact, not to remove it.",
+      "story": "When planners in coastal cities prepare for floods, they rarely promise to stop the sea. They talk about mitigation instead. Mangroves are replanted along the shore to absorb storm surges. Drains are widened. New houses are raised on plinths. Each measure accepts that floods will still come, and works to reduce the damage they do. That is exactly what mitigate means: not to prevent something bad from happening, but to soften the blow when it does.",
+      "etymology": "From Latin mitigare 'to soften, make mild', from mitis 'mild, gentle' + agere 'to do, make'.",
+      "mnemonic": "MITIGATE: put a MITT on the GATE so it softens the blow when it slams.",
+      "examples": [
+        "Planting trees can mitigate the heat in crowded cities.",
+        "Her apology did little to mitigate the damage."
+      ],
+      "synonyms": [
+        "alleviate",
+        "lessen",
+        "ease"
+      ],
+      "antonyms": [
+        "aggravate",
+        "worsen",
+        "intensify"
+      ],
+      "commonMistakes": [
+        "Saying 'mitigate against': the phrase you want is 'militate against' (to work against). You simply mitigate something.",
+        "Using it to mean eliminate: mitigating reduces harm but does not remove it."
+      ],
+      "usageChallenge": "Write about one thing you do to mitigate stress in a busy week.",
+      "exercises": {
+        "meaningDistractors": [
+          "To move to another country",
+          "To argue strongly in favour of",
+          "To repeat something word for word"
+        ],
+        "contextCorrect": [
+          "The company offered refunds to mitigate customers' anger.",
+          "Wearing a helmet mitigates the risk of serious head injury."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The new evidence mitigates against his release.",
+            "why": "This should be 'militates against'; mitigate means to lessen something."
+          },
+          {
+            "sentence": "The vaccine completely mitigated the disease from the region.",
+            "why": "Removing something entirely is eradicating; mitigate means reducing its severity."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "Good insulation can ___ the effects of a cold winter.",
+            "answer": "mitigate"
+          },
+          {
+            "sentence": "The judge noted several ___ circumstances before sentencing.",
+            "answer": "mitigating"
+          }
+        ]
+      }
+    },
+    {
+      "id": "obsequious",
+      "seq": 10,
+      "word": "obsequious",
+      "forms": [
+        "obsequious",
+        "obsequiously",
+        "obsequiousness"
+      ],
+      "ipa": "/əbˈsiːkwiəs/",
+      "respelling": "ub-SEE-kwee-us",
+      "partOfSpeech": "adjective",
+      "difficulty": "advanced",
+      "definition": "Excessively eager to please or obey; fawning.",
+      "simpleExplanation": "An obsequious person flatters and agrees too much, usually to get something.",
+      "story": "In Charles Dickens's David Copperfield, the clerk Uriah Heep never stops telling people how 'umble he is. He wrings his hands, bows and agrees with everyone, while quietly gaining power over his employer, Mr Wickfield, and cheating him. Readers soon see that the humility is a performance. Uriah Heep became so famous that his name is still used for a certain kind of person: one whose constant flattery and eagerness to serve hide pure self-interest. The word for that manner is obsequious.",
+      "etymology": "From Latin obsequiosus 'compliant', from obsequium 'compliance', from obsequi 'to comply with', from ob 'towards' + sequi 'to follow'.",
+      "mnemonic": "OBSEQUIOUS people always follow (Latin 'sequi') behind the boss, agreeing with everything.",
+      "examples": [
+        "The obsequious waiter refilled our glasses after every sip.",
+        "He was obsequious to his superiors and rude to everyone else."
+      ],
+      "synonyms": [
+        "servile",
+        "fawning",
+        "sycophantic"
+      ],
+      "antonyms": [
+        "assertive",
+        "independent",
+        "self-respecting"
+      ],
+      "commonMistakes": [
+        "Using it as praise for good service: obsequious is negative and implies excess or insincerity.",
+        "Confusing it with 'obsequies', a formal word for funeral rites."
+      ],
+      "usageChallenge": "Describe an obsequious character from a book, a film or an office you know.",
+      "exercises": {
+        "meaningDistractors": [
+          "Deeply respectful of the dead",
+          "Easily noticed or conspicuous",
+          "Difficult to understand"
+        ],
+        "contextCorrect": [
+          "The obsequious assistant laughed at every one of the director's jokes.",
+          "Her obsequious emails to the client embarrassed the rest of the team."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The priest led the obsequious ceremony at the graveside.",
+            "why": "Funeral rites are 'obsequies'; obsequious means fawning."
+          },
+          {
+            "sentence": "The obsequious mule refused to follow anyone.",
+            "why": "Refusing to follow is the opposite of obsequious, which means over-eager to obey."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "Tired of ___ praise, the author wanted honest criticism.",
+            "answer": "obsequious"
+          },
+          {
+            "sentence": "The manager's ___ towards investors was painful to watch.",
+            "answer": "obsequiousness"
+          }
+        ]
+      }
+    },
+    {
+      "id": "recalcitrant",
+      "seq": 11,
+      "word": "recalcitrant",
+      "forms": [
+        "recalcitrant",
+        "recalcitrance"
+      ],
+      "ipa": "/rɪˈkælsɪtrənt/",
+      "respelling": "rih-KAL-sih-trunt",
+      "partOfSpeech": "adjective",
+      "difficulty": "very_advanced",
+      "definition": "Having an obstinately uncooperative attitude towards authority or discipline.",
+      "simpleExplanation": "A recalcitrant person, or thing, keeps resisting being controlled.",
+      "story": "The Latin verb recalcitrare described what a stubborn horse or mule does when a rider tries to force it forward: it kicks back with its heels. Calx was Latin for 'heel'. Later writers applied the image to people who resisted orders, and English borrowed it in the nineteenth century. So the next time someone digs in their heels against a rule, picture the mule behind the word: ears back, hooves flying, going nowhere it does not want to go.",
+      "etymology": "From Latin recalcitrare 'to kick back', from re- 'back' + calcitrare 'to kick', from calx 'heel'.",
+      "mnemonic": "RE-CALC-itrant: a mule kicking back with its heel (Latin 'calx') at anyone who gives orders.",
+      "examples": [
+        "The teacher had a strategy for even the most recalcitrant pupils.",
+        "A recalcitrant printer jammed three times before the meeting."
+      ],
+      "synonyms": [
+        "defiant",
+        "uncooperative",
+        "unruly"
+      ],
+      "antonyms": [
+        "compliant",
+        "docile",
+        "obedient"
+      ],
+      "commonMistakes": [
+        "Using it for someone who is merely slow or reluctant once: it suggests repeated, stubborn resistance to authority.",
+        "Confusing it with 'recant', which means to take back a statement."
+      ],
+      "usageChallenge": "Write about a recalcitrant person or object you finally won over.",
+      "exercises": {
+        "meaningDistractors": [
+          "Taking back a statement publicly",
+          "Calculating something again",
+          "Shy and quietly withdrawn"
+        ],
+        "contextCorrect": [
+          "The recalcitrant shareholders blocked every proposal for change.",
+          "Two recalcitrant villages refused to join the new district."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "Shown the new evidence, the witness became recalcitrant and withdrew her statement.",
+            "why": "Withdrawing a statement is recanting; recalcitrant means stubbornly resisting authority."
+          },
+          {
+            "sentence": "The recalcitrant student followed every instruction perfectly.",
+            "why": "Following every instruction is compliant, the opposite of recalcitrant."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "Even the most ___ committee member eventually signed.",
+            "answer": "recalcitrant"
+          },
+          {
+            "sentence": "The minister blamed the delay on the ___ of local officials.",
+            "answer": "recalcitrance"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ubiquitous",
+      "seq": 12,
+      "word": "ubiquitous",
+      "forms": [
+        "ubiquitous",
+        "ubiquitously",
+        "ubiquity"
+      ],
+      "ipa": "/juːˈbɪkwɪtəs/",
+      "respelling": "yoo-BIK-wih-tus",
+      "partOfSpeech": "adjective",
+      "difficulty": "intermediate",
+      "definition": "Present, appearing or found everywhere.",
+      "simpleExplanation": "Something ubiquitous is so common that you see it wherever you go.",
+      "story": "Walk down almost any street in an Indian town and notice what you see everywhere: tea stalls, scooters, mobile shops, someone selling chargers. A generation ago, a mobile phone was a status symbol carried by a few. Now phones are in the hands of vegetable sellers, schoolchildren and grandparents alike, and payment QR codes hang in nearly every shop. Ubiquitous describes exactly this: not just common or popular, but so widespread that something seems to be in every place at once.",
+      "etymology": "From Latin ubique 'everywhere', from ubi 'where'.",
+      "mnemonic": "u-BIQUIT-ous sounds like 'you BUY IT': everyone has bought one, so it is everywhere.",
+      "examples": [
+        "Smartphones have become ubiquitous in classrooms.",
+        "The ubiquitous plastic bag is slowly being banned in many cities."
+      ],
+      "synonyms": [
+        "omnipresent",
+        "pervasive",
+        "widespread"
+      ],
+      "antonyms": [
+        "rare",
+        "scarce",
+        "uncommon"
+      ],
+      "commonMistakes": [
+        "Using it for something merely popular or fashionable: ubiquitous means it is found nearly everywhere.",
+        "Piling on intensifiers like 'very ubiquitous': 'increasingly ubiquitous' is fine, but 'very' adds nothing."
+      ],
+      "usageChallenge": "Name something ubiquitous in your neighbourhood that was rare when you were a child.",
+      "exercises": {
+        "meaningDistractors": [
+          "Unusual and hard to find",
+          "Loud and attention-seeking",
+          "Ancient and historically important"
+        ],
+        "contextCorrect": [
+          "Cricket conversations are ubiquitous during the World Cup.",
+          "Security cameras are now ubiquitous in shopping malls."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The ubiquitous snow leopard is seen by only a handful of people each year.",
+            "why": "Rarely seen means scarce, the opposite of ubiquitous."
+          },
+          {
+            "sentence": "He gave a ubiquitous speech that nobody at the back could hear.",
+            "why": "Ubiquitous means present everywhere; it says nothing about loudness or clarity."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "QR codes have become ___ in shops and restaurants.",
+            "answer": "ubiquitous"
+          },
+          {
+            "sentence": "The ___ of social media makes it hard to switch off.",
+            "answer": "ubiquity"
+          }
+        ]
+      }
+    },
+    {
+      "id": "serendipity",
+      "seq": 13,
+      "word": "serendipity",
+      "forms": [
+        "serendipity",
+        "serendipitous",
+        "serendipitously"
+      ],
+      "ipa": "/ˌsɛrənˈdɪpɪti/",
+      "respelling": "seh-run-DIP-ih-tee",
+      "partOfSpeech": "noun",
+      "difficulty": "advanced",
+      "definition": "The occurrence of happy or useful discoveries by chance.",
+      "simpleExplanation": "Serendipity is finding something good that you were not looking for.",
+      "story": "In 1754 the English writer Horace Walpole coined serendipity in a letter to a friend. He took it from a Persian fairy tale, The Three Princes of Serendip, whose heroes kept making discoveries, by accident and cleverness, of things they had not set out to find. Serendip is an old name for Sri Lanka. A famous example came in 1928, when Alexander Fleming returned from holiday to find a mould killing the bacteria in a dish he had left out. That accident led to penicillin.",
+      "etymology": "Coined by Horace Walpole in 1754 from the tale The Three Princes of Serendip. Serendip is an old name for Sri Lanka.",
+      "mnemonic": "SERENDIPITY: take a SERENE DIP in the sea and come up holding a pearl you were not looking for.",
+      "examples": [
+        "By pure serendipity, I sat next to my future business partner on the train.",
+        "Many scientific breakthroughs owe something to serendipity."
+      ],
+      "synonyms": [
+        "chance",
+        "fluke",
+        "happy accident"
+      ],
+      "antonyms": [
+        "misfortune",
+        "bad luck",
+        "design"
+      ],
+      "commonMistakes": [
+        "Using it for any coincidence: serendipity is a fortunate discovery, not just a chance event.",
+        "Using it for bad luck: it is always positive."
+      ],
+      "usageChallenge": "Describe a moment of serendipity that changed something for you.",
+      "exercises": {
+        "meaningDistractors": [
+          "A feeling of deep calm and peace",
+          "Careful planning over many years",
+          "A sudden piece of bad luck"
+        ],
+        "contextCorrect": [
+          "It was serendipity that the old letters turned up while we were renovating.",
+          "Their meeting in a secondhand bookshop was pure serendipity."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "Through serendipity, the train broke down and I missed my exam.",
+            "why": "Serendipity is a fortunate discovery, not bad luck."
+          },
+          {
+            "sentence": "After months of careful planning, the launch went ahead by serendipity.",
+            "why": "Something achieved by careful planning is not serendipity, which happens by chance."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "By ___, the book I needed was lying on the next table.",
+            "answer": "serendipity"
+          },
+          {
+            "sentence": "Their friendship began with a ___ meeting at a bus stop.",
+            "answer": "serendipitous"
+          }
+        ]
+      }
+    },
+    {
+      "id": "inveigle",
+      "seq": 14,
+      "word": "inveigle",
+      "forms": [
+        "inveigle",
+        "inveigles",
+        "inveigled",
+        "inveigling"
+      ],
+      "ipa": "/ɪnˈveɪɡəl/",
+      "respelling": "in-VAY-gul",
+      "partOfSpeech": "verb",
+      "difficulty": "very_advanced",
+      "definition": "To persuade someone to do something by deception or flattery.",
+      "simpleExplanation": "To inveigle someone is to trick or flatter them into something.",
+      "story": "Arjun had sworn he would never join the office quiz team. Then Priya asked, very casually, whether he still remembered all those cricket statistics. She mentioned that the rival team had joked that nobody in accounts could name three test captains. She bought him a coffee and said she was sure he was too busy anyway. By Friday he was sitting at the front of the hall with a buzzer, wondering how it had happened. Priya had not begged or ordered. She had inveigled him.",
+      "etymology": "From Anglo-French envegler 'to blind', from Old French aveugler, from aveugle 'blind'. To inveigle someone was originally to blind their judgement.",
+      "mnemonic": "INVEIGLE: draw a VEIL over someone's eyes, then lead them where you want.",
+      "examples": [
+        "He inveigled his way into the meeting by claiming to be a consultant.",
+        "She inveigled her brother into lending her the car."
+      ],
+      "synonyms": [
+        "wheedle",
+        "coax",
+        "lure"
+      ],
+      "antonyms": [
+        "deter",
+        "dissuade",
+        "discourage"
+      ],
+      "commonMistakes": [
+        "Using it for open persuasion or a direct order: inveigling involves trickery or flattery.",
+        "Confusing it with 'inveigh', which means to complain or protest strongly (inveigh against something)."
+      ],
+      "usageChallenge": "Write about a time someone inveigled you into something you had refused to do.",
+      "exercises": {
+        "meaningDistractors": [
+          "To protest loudly and angrily",
+          "To hide something from view",
+          "To investigate something carefully"
+        ],
+        "contextCorrect": [
+          "The scammers inveigled pensioners into sharing their bank details.",
+          "She inveigled an invitation to the launch by flattering the organiser."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The commander inveigled the troops to march at dawn by issuing a direct order.",
+            "why": "A direct order is not inveigling, which works through flattery or deceit."
+          },
+          {
+            "sentence": "The editorial inveigled against the new tax for three pages.",
+            "why": "Protesting strongly is 'inveigh against'; inveigle means to trick or coax."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "The salesman tried to ___ us into buying the extended warranty.",
+            "answer": "inveigle"
+          },
+          {
+            "sentence": "She ___ her way onto the guest list.",
+            "answer": "inveigled"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pragmatic",
+      "seq": 15,
+      "word": "pragmatic",
+      "forms": [
+        "pragmatic",
+        "pragmatically",
+        "pragmatism"
+      ],
+      "ipa": "/præɡˈmætɪk/",
+      "respelling": "prag-MAT-ik",
+      "partOfSpeech": "adjective",
+      "difficulty": "intermediate",
+      "definition": "Dealing with things sensibly and realistically, based on practical rather than theoretical considerations.",
+      "simpleExplanation": "A pragmatic person does what works, not what sounds perfect.",
+      "story": "When the village school's roof began to leak, the committee argued for weeks. One member wanted a brand-new building. Another wanted to wait for a government grant. Lakshmi, who ran the local self-help group, pointed out that the monsoon would start in three weeks. She collected small amounts from forty families, bought tarpaulin and roofing sheets, and had the roof patched in a weekend. It was not elegant, but the children stayed dry. Her approach was pragmatic: do what is possible now.",
+      "etymology": "From Greek pragmatikos 'fit for business, practical', from pragma 'deed, act', via Latin pragmaticus.",
+      "mnemonic": "PRAGMATIC = PRActical + autoMATIC: it just gets things working.",
+      "examples": [
+        "We need a pragmatic solution, not a perfect one.",
+        "She took a pragmatic view of the job: it paid well and was close to home."
+      ],
+      "synonyms": [
+        "practical",
+        "realistic",
+        "sensible"
+      ],
+      "antonyms": [
+        "idealistic",
+        "impractical",
+        "quixotic"
+      ],
+      "commonMistakes": [
+        "Using it to mean cynical or unprincipled: pragmatic is usually neutral or positive.",
+        "Confusing it with 'programmatic', which means following a set programme or plan."
+      ],
+      "usageChallenge": "Describe a pragmatic decision you made that went against your first instinct.",
+      "exercises": {
+        "meaningDistractors": [
+          "Full of grand ideals",
+          "Following a fixed computer program",
+          "Showing off one's knowledge"
+        ],
+        "contextCorrect": [
+          "Rather than wait for the perfect laptop, he made the pragmatic choice and bought last year's model.",
+          "A pragmatic manager focuses on what the team can deliver this month."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "His pragmatic plan was to sail around the world with no money or experience.",
+            "why": "That plan is unrealistic; pragmatic means practical."
+          },
+          {
+            "sentence": "The pragmatic script runs exactly the same steps every night.",
+            "why": "That describes something 'programmatic'; pragmatic is about practical good sense."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "It isn't ideal, but it is the most ___ option we have.",
+            "answer": "pragmatic"
+          },
+          {
+            "sentence": "She approached the problem ___, one step at a time.",
+            "answer": "pragmatically"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mercurial",
+      "seq": 16,
+      "word": "mercurial",
+      "forms": [
+        "mercurial",
+        "mercurially"
+      ],
+      "ipa": "/mɜːˈkjʊəriəl/",
+      "respelling": "mur-KYOOR-ee-ul",
+      "partOfSpeech": "adjective",
+      "difficulty": "advanced",
+      "definition": "Subject to sudden or unpredictable changes of mood or mind.",
+      "simpleExplanation": "A mercurial person can be cheerful one moment and furious the next.",
+      "story": "Mercury was the Roman messenger god, famous for his speed. The planet named after him circles the Sun faster than any other. Astrologers claimed that people born under Mercury were quick-witted, lively and changeable. The metal mercury, once called quicksilver, completes the picture: spill it and it breaks into shining beads that scatter and slide in every direction. Mercurial gathers all of this into one word for a person who is quick, often brilliant, and impossible to predict.",
+      "etymology": "From Latin mercurialis 'of Mercury', the swift messenger god; the sense also draws on the planet and the metal.",
+      "mnemonic": "MERCURIAL: like MERCURY in an old thermometer, shooting up and down without warning.",
+      "examples": [
+        "The band's mercurial lead singer walked off stage twice.",
+        "Working for a mercurial boss means never knowing what kind of day it will be."
+      ],
+      "synonyms": [
+        "volatile",
+        "capricious",
+        "temperamental"
+      ],
+      "antonyms": [
+        "stable",
+        "steady",
+        "even-tempered"
+      ],
+      "commonMistakes": [
+        "Using it only to mean bad-tempered: mercurial stresses unpredictability, often with liveliness or brilliance.",
+        "Confusing it with 'mercantile', which means relating to trade."
+      ],
+      "usageChallenge": "Describe someone mercurial you have worked with or read about.",
+      "exercises": {
+        "meaningDistractors": [
+          "Greedy and focused on money",
+          "Steady and reliable",
+          "Related to trade and markets"
+        ],
+        "contextCorrect": [
+          "The mercurial striker could win a match alone or vanish for ninety minutes.",
+          "Her mercurial moods kept the whole household on edge."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "He was mercurial, always calm and predictable in a crisis.",
+            "why": "Calm and predictable is the opposite of mercurial."
+          },
+          {
+            "sentence": "The mercurial district is full of banks and trading houses.",
+            "why": "That confuses it with 'mercantile', which relates to trade."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "The film director was known for his ___ temper.",
+            "answer": "mercurial"
+          },
+          {
+            "sentence": "Fans loved the ___ genius of the young chess player.",
+            "answer": "mercurial"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lugubrious",
+      "seq": 17,
+      "word": "lugubrious",
+      "forms": [
+        "lugubrious",
+        "lugubriously"
+      ],
+      "ipa": "/lʊˈɡuːbriəs/",
+      "respelling": "luh-GOO-bree-us",
+      "partOfSpeech": "adjective",
+      "difficulty": "very_advanced",
+      "definition": "Looking or sounding sad and dismal, often in an exaggerated way.",
+      "simpleExplanation": "Something lugubrious is gloomy and mournful, sometimes to the point of being comic.",
+      "story": "Every family seems to have one relative who can make anything sound like a tragedy. In this one it is Uncle Ravi. Rain on a holiday is announced in the voice of a newsreader reporting a disaster. A cracked cup deserves a long sigh and a speech about how nothing lasts. The children imitate his slow, sorrowful tone behind his back until they are helpless with laughter. Lugubrious is the perfect word for him: mournful, heavy, and just a little ridiculous.",
+      "etymology": "From Latin lugubris 'mournful', from lugere 'to mourn'.",
+      "mnemonic": "LUGUBRIOUS: LUGging a heavy BRIck of sorrow everywhere you go.",
+      "examples": [
+        "The violin played a lugubrious melody.",
+        "He gave a lugubrious account of his delayed train journey."
+      ],
+      "synonyms": [
+        "mournful",
+        "doleful",
+        "gloomy"
+      ],
+      "antonyms": [
+        "cheerful",
+        "jovial",
+        "buoyant"
+      ],
+      "commonMistakes": [
+        "Using it to mean slow or heavy without sadness: the core sense is mournful.",
+        "Linking it to 'lubricate': it has nothing to do with being slippery."
+      ],
+      "usageChallenge": "Describe something you once made sound more lugubrious than it really was.",
+      "exercises": {
+        "meaningDistractors": [
+          "Slippery and smooth",
+          "Wildly excited",
+          "Bright and colourful"
+        ],
+        "contextCorrect": [
+          "The basset hound gave us a lugubrious look when we left without him.",
+          "Her lugubrious speech dampened the mood of the party."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The engine runs better once the parts are lugubrious.",
+            "why": "That confuses it with 'lubricated'; lugubrious means mournful."
+          },
+          {
+            "sentence": "The children's lugubrious shouts of joy filled the park.",
+            "why": "Shouts of joy are not mournful."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "The actor delivered the bad news in a ___ voice.",
+            "answer": "lugubrious"
+          },
+          {
+            "sentence": "He sighed ___ and announced that the match was lost.",
+            "answer": "lugubriously"
+          }
+        ]
+      }
+    },
+    {
+      "id": "candid",
+      "seq": 18,
+      "word": "candid",
+      "forms": [
+        "candid",
+        "candidly",
+        "candour",
+        "candor"
+      ],
+      "ipa": "/ˈkændɪd/",
+      "respelling": "KAN-did",
+      "partOfSpeech": "adjective",
+      "difficulty": "intermediate",
+      "definition": "Truthful and straightforward; frank.",
+      "simpleExplanation": "A candid person tells you what they really think.",
+      "story": "In ancient Rome, a man seeking public office wore a toga rubbed with chalk to make it gleaming white. The Latin for 'shining white' was candidus, so the garment was a toga candida, and the man wearing it was a candidatus, a candidate. White suggested purity and honesty, and candidus came to mean sincere as well as white. English kept both words: candidate for the person seeking office, and candid for the open honesty we hope that person will show.",
+      "etymology": "From Latin candidus 'white, pure, sincere'. Candidate comes from the same root.",
+      "mnemonic": "CANDID: a candidate in a spotless white toga, with nothing to hide.",
+      "examples": [
+        "Thank you for your candid feedback on the draft.",
+        "In a candid interview, the actor spoke about his failures."
+      ],
+      "synonyms": [
+        "frank",
+        "honest",
+        "forthright"
+      ],
+      "antonyms": [
+        "evasive",
+        "guarded",
+        "deceptive"
+      ],
+      "commonMistakes": [
+        "Using it to mean rude: candid speech is honest, but it need not be unkind.",
+        "Mixing up senses: a 'candid photo' means unposed, which is different from being frank in speech."
+      ],
+      "usageChallenge": "Write one candid sentence about something you could do better this year.",
+      "exercises": {
+        "meaningDistractors": [
+          "Sweet and sugary",
+          "Formally nominated for office",
+          "Secretive and guarded"
+        ],
+        "contextCorrect": [
+          "My mentor was candid: the business plan would not survive its first year.",
+          "She gave a candid account of why the project failed."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The minister was candid and refused to answer any question directly.",
+            "why": "Refusing to answer directly is evasive, the opposite of candid."
+          },
+          {
+            "sentence": "Three candid people are standing in the council election.",
+            "why": "People standing for election are candidates; candid means frank."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "I will be ___ with you: the numbers don't add up.",
+            "answer": "candid"
+          },
+          {
+            "sentence": "He spoke ___ about his years in debt.",
+            "answer": "candidly"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maverick",
+      "seq": 19,
+      "word": "maverick",
+      "forms": [
+        "maverick",
+        "mavericks"
+      ],
+      "ipa": "/ˈmævərɪk/",
+      "respelling": "MAV-uh-rik",
+      "partOfSpeech": "noun",
+      "difficulty": "advanced",
+      "definition": "An unorthodox, independent-minded person who refuses to follow the usual rules or conventions.",
+      "simpleExplanation": "A maverick does things their own way, often against the group.",
+      "story": "Samuel Maverick was a nineteenth-century Texas lawyer and landowner who did not brand the calves in his herd. Cattle wandering the open range without a brand came to be called mavericks, and cowhands who rounded them up could claim them. By the late 1800s the word had moved from unbranded cattle to people: anyone who refused to carry a group's mark, whether a party, a profession or a tradition. Today a maverick is an independent spirit, sometimes admired and sometimes resented.",
+      "etymology": "From Samuel A. Maverick (1803–1870), a Texas landowner who left his cattle unbranded.",
+      "mnemonic": "MAVERICK: the one calf in the herd with no brand, wandering off on its own.",
+      "examples": [
+        "She was a maverick in the industry, refusing to follow the usual business model.",
+        "The party's mavericks voted against the bill."
+      ],
+      "synonyms": [
+        "nonconformist",
+        "individualist",
+        "rebel"
+      ],
+      "antonyms": [
+        "conformist",
+        "traditionalist",
+        "follower"
+      ],
+      "commonMistakes": [
+        "Using it to mean reckless: a maverick is independent, not necessarily careless.",
+        "Assuming it is always praise: it can also suggest someone difficult to work with."
+      ],
+      "usageChallenge": "Describe a maverick whose independent thinking you admire.",
+      "exercises": {
+        "meaningDistractors": [
+          "A skilled cattle herder",
+          "A loyal follower of tradition",
+          "A person who changes their mind often"
+        ],
+        "contextCorrect": [
+          "The maverick scientist published her results on a blog instead of in a journal.",
+          "A maverick in a family of lawyers, he became a potter."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "A true maverick, he always followed the party line.",
+            "why": "Always following the party line is conformist, the opposite of a maverick."
+          },
+          {
+            "sentence": "The maverick rounded up the stray cattle and branded them.",
+            "why": "In modern use a maverick is an independent person; a cattle worker is a cowhand."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "The company was founded by a ___ who ignored every expert.",
+            "answer": "maverick"
+          },
+          {
+            "sentence": "Several ___ on the committee refused to sign.",
+            "answer": "mavericks"
+          }
+        ]
+      }
+    },
+    {
+      "id": "perspicacious",
+      "seq": 20,
+      "word": "perspicacious",
+      "forms": [
+        "perspicacious",
+        "perspicaciously",
+        "perspicacity"
+      ],
+      "ipa": "/ˌpɜːspɪˈkeɪʃəs/",
+      "respelling": "pur-spih-KAY-shus",
+      "partOfSpeech": "adjective",
+      "difficulty": "very_advanced",
+      "definition": "Having a ready insight into and understanding of things; mentally sharp.",
+      "simpleExplanation": "A perspicacious person notices what others miss and understands it quickly.",
+      "story": "At the end of a long meeting about falling sales, everyone blamed the competition, the economy and the season. The newest analyst asked one question: why had sales fallen only in the two cities where the app had been updated in March? The room went quiet. It turned out the update had broken the payment screen for some users. In her review, her manager wrote that she was perspicacious: she had seen through the noise straight to the cause.",
+      "etymology": "From Latin perspicax 'sharp-sighted', from perspicere 'to see through', from per 'through' + specere 'to look'.",
+      "mnemonic": "PERSPICACIOUS people wear PERfect SPECtacles: they see right through a problem.",
+      "examples": [
+        "A perspicacious reader will spot the twist early.",
+        "Her perspicacious comments saved the project months of work."
+      ],
+      "synonyms": [
+        "shrewd",
+        "astute",
+        "discerning"
+      ],
+      "antonyms": [
+        "obtuse",
+        "dense",
+        "unobservant"
+      ],
+      "commonMistakes": [
+        "Confusing it with 'perspicuous', which means clearly expressed and easy to understand.",
+        "Using it for physical eyesight: it means mental sharpness."
+      ],
+      "usageChallenge": "Write about a perspicacious remark that changed how you saw a situation.",
+      "exercises": {
+        "meaningDistractors": [
+          "Clearly written and easy to follow",
+          "Sweating heavily",
+          "Suspicious of other people"
+        ],
+        "contextCorrect": [
+          "The perspicacious investor sold her shares just before the crash.",
+          "A perspicacious teacher noticed that the boy could not see the board."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The manual is so perspicacious that anyone can follow it.",
+            "why": "Easy-to-follow writing is 'perspicuous'; perspicacious describes a person's insight."
+          },
+          {
+            "sentence": "After the long run he was perspicacious and needed a shower.",
+            "why": "That confuses it with 'perspiring'."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "It took a ___ editor to spot the flaw in the argument.",
+            "answer": "perspicacious"
+          },
+          {
+            "sentence": "Her ___ impressed the interview panel.",
+            "answer": "perspicacity"
+          }
+        ]
+      }
+    },
+    {
+      "id": "meticulous",
+      "seq": 21,
+      "word": "meticulous",
+      "forms": [
+        "meticulous",
+        "meticulously",
+        "meticulousness"
+      ],
+      "ipa": "/məˈtɪkjʊləs/",
+      "respelling": "muh-TIK-yuh-lus",
+      "partOfSpeech": "adjective",
+      "difficulty": "intermediate",
+      "definition": "Showing great attention to detail; very careful and precise.",
+      "simpleExplanation": "A meticulous person checks every small detail.",
+      "story": "Meticulous has an unexpected past. It comes from Latin meticulosus, 'fearful', from metus, 'fear', and when it entered English in the 1500s it meant timid. Over time the meaning shifted from being afraid, to being afraid of making a mistake, to taking great care. Picture a jeweller setting a tiny diamond, holding her breath and checking the setting three times. A trace of that old fear is still there, but it has become something admirable: careful precision.",
+      "etymology": "From Latin meticulosus 'fearful', from metus 'fear'. In sixteenth-century English it meant timid.",
+      "mnemonic": "METICULOUS: careful people MEasure TICk by TICk, afraid (Latin 'metus') of any mistake.",
+      "examples": [
+        "She kept meticulous records of every expense.",
+        "The restoration was carried out with meticulous care."
+      ],
+      "synonyms": [
+        "thorough",
+        "painstaking",
+        "scrupulous"
+      ],
+      "antonyms": [
+        "careless",
+        "sloppy",
+        "slapdash"
+      ],
+      "commonMistakes": [
+        "Using it to mean fussy in a negative way: meticulous is usually praise.",
+        "Misspelling it as 'meticulus' or 'meticulious'."
+      ],
+      "usageChallenge": "Describe a task you do meticulously, and why it matters to you.",
+      "exercises": {
+        "meaningDistractors": [
+          "Quick and impulsive",
+          "Small and easily missed",
+          "Fond of showing off in public"
+        ],
+        "contextCorrect": [
+          "His meticulous notes made it easy for someone else to pick up the project.",
+          "The surgeon was meticulous about every stitch."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The meticulous report was full of typos and missing figures.",
+            "why": "Errors and gaps show carelessness, the opposite of meticulous."
+          },
+          {
+            "sentence": "He made a meticulous decision on the spur of the moment.",
+            "why": "Spur-of-the-moment decisions are impulsive; meticulous implies careful attention."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "The accountant was ___ about checking every invoice.",
+            "answer": "meticulous"
+          },
+          {
+            "sentence": "She ___ labelled each jar in the pantry.",
+            "answer": "meticulously"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tantalize",
+      "seq": 22,
+      "word": "tantalize",
+      "forms": [
+        "tantalize",
+        "tantalizes",
+        "tantalized",
+        "tantalizing",
+        "tantalise",
+        "tantalises",
+        "tantalised",
+        "tantalising"
+      ],
+      "ipa": "/ˈtæntəlaɪz/",
+      "respelling": "TAN-tuh-lyze",
+      "partOfSpeech": "verb",
+      "difficulty": "advanced",
+      "definition": "To tease or torment someone with the sight or promise of something they cannot have.",
+      "simpleExplanation": "To tantalize is to dangle something just out of reach.",
+      "story": "In Greek myth, Tantalus was a king who offended the gods; in one version he served them his own son at a feast to test whether they would notice. His punishment in the underworld was perfectly cruel. He stood up to his chin in a pool of water beneath a tree heavy with fruit. Whenever he bent to drink, the water drained away. Whenever he reached for the fruit, the wind lifted the branches out of his grasp. His name gave us tantalize.",
+      "etymology": "From Tantalus, a king in Greek mythology punished with food and water forever just out of reach.",
+      "mnemonic": "TANTALIZE: TANTALUS stretching for fruit he will never taste.",
+      "examples": [
+        "The smell of fresh bread tantalized us all morning.",
+        "The trailer tantalized fans with a glimpse of the new villain."
+      ],
+      "synonyms": [
+        "tease",
+        "tempt",
+        "torment"
+      ],
+      "antonyms": [
+        "satisfy",
+        "fulfil",
+        "gratify"
+      ],
+      "commonMistakes": [
+        "Using it to mean simply attract or delight: tantalizing implies something wanted but withheld.",
+        "Thinking the British spelling 'tantalise' is wrong: both spellings are correct."
+      ],
+      "usageChallenge": "Write about something that tantalized you because it was just out of reach.",
+      "exercises": {
+        "meaningDistractors": [
+          "To shout angrily at someone",
+          "To fully satisfy a desire",
+          "To make something shine"
+        ],
+        "contextCorrect": [
+          "The view of the summit tantalized the climbers for hours.",
+          "Tantalizing hints about the sequel kept readers hooked."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The buffet tantalized us so much that we ate until we were full.",
+            "why": "Eating your fill is satisfying a desire; tantalize means keeping it out of reach."
+          },
+          {
+            "sentence": "She tantalized the brass until it shone.",
+            "why": "That means polishing; tantalize means to tease with something unattainable."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "The bakery window ___ every child who walked past.",
+            "answer": "tantalized"
+          },
+          {
+            "sentence": "There was a ___ glimpse of the sea between the buildings.",
+            "answer": "tantalizing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pellucid",
+      "seq": 23,
+      "word": "pellucid",
+      "forms": [
+        "pellucid",
+        "pellucidly"
+      ],
+      "ipa": "/pəˈluːsɪd/",
+      "respelling": "puh-LOO-sid",
+      "partOfSpeech": "adjective",
+      "difficulty": "very_advanced",
+      "definition": "Translucently clear; of writing or style, very easy to understand.",
+      "simpleExplanation": "Pellucid means very clear, like clean water or clear writing.",
+      "story": "Imagine a mountain lake on a still morning, so clear that you can count the pebbles four metres down. Light passes through the water as if it were glass. Writers borrow the same word for prose that works the same way: sentences so clear that the reader sees the idea directly, without effort or fog. The best science writers aim for pellucid explanations, so that a difficult idea arrives in the reader's mind as plainly as those pebbles on the lakebed.",
+      "etymology": "From Latin pellucidus, from perlucere 'to shine through', from per 'through' + lucere 'to shine'. Lucid shares the root.",
+      "mnemonic": "PELLUCID: PERfectly LUCID, with light passing straight through.",
+      "examples": [
+        "The stream ran pellucid over the stones.",
+        "Her pellucid prose made complex tax law easy to follow."
+      ],
+      "synonyms": [
+        "transparent",
+        "lucid",
+        "crystal-clear"
+      ],
+      "antonyms": [
+        "murky",
+        "opaque",
+        "obscure"
+      ],
+      "commonMistakes": [
+        "Using it for something merely shiny: pellucid means you can see through it, or understand it easily.",
+        "Using it for personalities: it describes water, air, light and writing."
+      ],
+      "usageChallenge": "Rewrite a confusing instruction you once received so that it is pellucid.",
+      "exercises": {
+        "meaningDistractors": [
+          "Thick and sticky",
+          "Glowing faintly in the dark",
+          "Brightly coloured"
+        ],
+        "contextCorrect": [
+          "The textbook's pellucid diagrams finally helped me understand the heart.",
+          "We swam in pellucid water above the coral."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The river was pellucid with mud after the storm.",
+            "why": "Muddy water is murky, the opposite of pellucid."
+          },
+          {
+            "sentence": "His essay was so pellucid that nobody could follow the argument.",
+            "why": "Pellucid writing is easy to follow."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "The air after the rain was ___ and cool.",
+            "answer": "pellucid"
+          },
+          {
+            "sentence": "She explained the new rules with ___ clarity.",
+            "answer": "pellucid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ostracize",
+      "seq": 24,
+      "word": "ostracize",
+      "forms": [
+        "ostracize",
+        "ostracizes",
+        "ostracized",
+        "ostracizing",
+        "ostracism",
+        "ostracise",
+        "ostracised",
+        "ostracising"
+      ],
+      "ipa": "/ˈɒstrəsaɪz/",
+      "respelling": "OS-truh-syze",
+      "partOfSpeech": "verb",
+      "difficulty": "intermediate",
+      "definition": "To exclude someone from a society or group.",
+      "simpleExplanation": "To ostracize someone is to shut them out and refuse to include them.",
+      "story": "In ancient Athens, citizens could vote to send a powerful person into exile for ten years without any trial. Each voter scratched a name onto a broken piece of pottery called an ostrakon. If enough shards were cast, the person named most often had to leave the city. The process was called ostracism. It was meant to stop anyone growing too powerful, though it was sometimes used against rivals. Today we ostracize people without pottery, simply by leaving them out.",
+      "etymology": "From Greek ostrakizein, from ostrakon 'potsherd', the pottery fragment on which Athenians wrote the name of the person to be exiled.",
+      "mnemonic": "OSTRAcize: your name scratched on an OSTRAkon, and the city sends you away.",
+      "examples": [
+        "He was ostracized by colleagues after reporting the fraud.",
+        "Children who seem different are sometimes ostracized at school."
+      ],
+      "synonyms": [
+        "exclude",
+        "shun",
+        "cold-shoulder"
+      ],
+      "antonyms": [
+        "include",
+        "welcome",
+        "embrace"
+      ],
+      "commonMistakes": [
+        "Using it for a single criticism or disagreement: ostracizing means shutting someone out of the group.",
+        "Thinking the British spelling 'ostracise' is wrong: both spellings are correct."
+      ],
+      "usageChallenge": "Write about a time you saw someone ostracized, and what you did or wish you had done.",
+      "exercises": {
+        "meaningDistractors": [
+          "To praise someone publicly",
+          "To hide from danger",
+          "To argue a point at great length"
+        ],
+        "contextCorrect": [
+          "The family was ostracized by the village for marrying outside the community.",
+          "Whistleblowers are often ostracized even when they are proved right."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The team ostracized her by inviting her to every meeting and lunch.",
+            "why": "Inviting someone to everything includes them, the opposite of ostracizing."
+          },
+          {
+            "sentence": "He ostracized his head in the sand to avoid the news.",
+            "why": "That mixes it up with the ostrich image; ostracize means to exclude someone."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "After the scandal, he found himself ___ by former friends.",
+            "answer": "ostracized"
+          },
+          {
+            "sentence": "Fear of social ___ keeps many people quiet.",
+            "answer": "ostracism"
+          }
+        ]
+      }
+    },
+    {
+      "id": "obfuscate",
+      "seq": 25,
+      "word": "obfuscate",
+      "forms": [
+        "obfuscate",
+        "obfuscates",
+        "obfuscated",
+        "obfuscating",
+        "obfuscation"
+      ],
+      "ipa": "/ˈɒbfʌskeɪt/",
+      "respelling": "OB-fuh-skayt",
+      "partOfSpeech": "verb",
+      "difficulty": "advanced",
+      "definition": "To make something unclear or hard to understand, usually deliberately.",
+      "simpleExplanation": "To obfuscate is to make something confusing on purpose.",
+      "story": "Imagine a bank writing to its customers about 'changes to your account'. The letter runs to three pages of phrases like 'revised remuneration methodology' and 'alignment of tiered benefit structures'. Only near the end, in small print, does it reveal that the interest rate on savings is being cut to almost nothing. A consumer group reading it would say the bank had obfuscated: it had buried unwelcome news under so much fog that few readers would ever find it.",
+      "etymology": "From Late Latin obfuscare 'to darken', from ob 'over' + fuscare 'to darken', from fuscus 'dark'.",
+      "mnemonic": "OB-FUS-cate: add so much FUSS and fog that nobody can see the point.",
+      "examples": [
+        "The report used jargon to obfuscate the real costs.",
+        "Stop obfuscating and give me a straight answer."
+      ],
+      "synonyms": [
+        "obscure",
+        "muddle",
+        "cloud"
+      ],
+      "antonyms": [
+        "clarify",
+        "illuminate",
+        "elucidate"
+      ],
+      "commonMistakes": [
+        "Using it for something accidentally confusing: obfuscate usually implies intention.",
+        "Confusing it with 'obstruct': obfuscating hides meaning; it does not physically block anything."
+      ],
+      "usageChallenge": "Write about a time someone obfuscated to avoid admitting a mistake.",
+      "exercises": {
+        "meaningDistractors": [
+          "To explain step by step",
+          "To block a road or path",
+          "To make an official announcement"
+        ],
+        "contextCorrect": [
+          "The terms and conditions seemed designed to obfuscate the cancellation fee.",
+          "Lawyers accused the company of obfuscating its safety record."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The teacher obfuscated the lesson so that every student understood it.",
+            "why": "Making something understood is clarifying, the opposite of obfuscating."
+          },
+          {
+            "sentence": "A fallen tree obfuscated the road for hours.",
+            "why": "A tree physically blocks a road; that is 'obstruct'."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "Some politicians use statistics to ___ rather than inform.",
+            "answer": "obfuscate"
+          },
+          {
+            "sentence": "The contract was full of deliberate ___.",
+            "answer": "obfuscation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "intransigent",
+      "seq": 26,
+      "word": "intransigent",
+      "forms": [
+        "intransigent",
+        "intransigently",
+        "intransigence"
+      ],
+      "ipa": "/ɪnˈtrænsɪdʒənt/",
+      "respelling": "in-TRAN-sih-junt",
+      "partOfSpeech": "adjective",
+      "difficulty": "very_advanced",
+      "definition": "Unwilling or refusing to change one's views or to agree to a compromise.",
+      "simpleExplanation": "An intransigent person will not compromise at all.",
+      "story": "In 1873 Spain briefly became a republic. Among its supporters was a radical faction that refused any compromise with moderates and pushed for self-governing cantons instead of a central state. They became known as los intransigentes, roughly 'those who will not come to terms'. French newspapers picked up the label as intransigeant, and English borrowed it soon after. The word still carries that political flavour: an intransigent side in a negotiation is one that will not budge an inch.",
+      "etymology": "From Spanish los intransigentes, a faction of Spanish republicans in the 1870s, from in- 'not' + transigir 'to compromise', via French.",
+      "mnemonic": "INTRANSIGENT: never IN TRANSIT; they will not move from their position.",
+      "examples": [
+        "Both sides remained intransigent, and the talks collapsed.",
+        "The union accused management of being intransigent on pay."
+      ],
+      "synonyms": [
+        "uncompromising",
+        "unbending",
+        "obdurate"
+      ],
+      "antonyms": [
+        "flexible",
+        "accommodating",
+        "conciliatory"
+      ],
+      "commonMistakes": [
+        "Confusing it with 'intransitive', which describes a verb that takes no object.",
+        "Using it for brief hesitation: intransigent means a fixed refusal to compromise."
+      ],
+      "usageChallenge": "Describe a negotiation where someone's intransigent stance helped or hurt them.",
+      "exercises": {
+        "meaningDistractors": [
+          "Constantly moving from place to place",
+          "Willing to meet halfway",
+          "Shy in large groups"
+        ],
+        "contextCorrect": [
+          "The landlord's intransigent position on rent forced the café to close.",
+          "Intransigent leaders on both sides prolonged the dispute."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "'Sleep' is an intransigent verb because it takes no object.",
+            "why": "That is 'intransitive'; intransigent means refusing to compromise."
+          },
+          {
+            "sentence": "She was intransigent and happily met us halfway.",
+            "why": "Meeting halfway is compromise, the opposite of intransigent."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "Neither government would move from its ___ position.",
+            "answer": "intransigent"
+          },
+          {
+            "sentence": "His ___ on the issue cost him the deal.",
+            "answer": "intransigence"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nonchalant",
+      "seq": 27,
+      "word": "nonchalant",
+      "forms": [
+        "nonchalant",
+        "nonchalantly",
+        "nonchalance"
+      ],
+      "ipa": "/ˈnɒnʃələnt/",
+      "respelling": "NON-shuh-lunt",
+      "partOfSpeech": "adjective",
+      "difficulty": "intermediate",
+      "definition": "Appearing casually calm and relaxed; not showing anxiety, interest or enthusiasm.",
+      "simpleExplanation": "A nonchalant person looks completely unbothered.",
+      "story": "Before the final ball of the match, the batsman needed four runs to win. The stadium was roaring and thousands of phones were raised. He adjusted his gloves, glanced up at the sky and looked almost bored, as if he were waiting for a bus. Then he hit the ball over the boundary and walked off with a small nod. The commentators called it nonchalant: so calm and casual under pressure that it looked effortless.",
+      "etymology": "From French nonchalant, from nonchaloir 'to be unconcerned', from non 'not' + chaloir 'to matter, concern', from Latin calere 'to be warm'.",
+      "mnemonic": "NON-CHAL-ant: NO CHALlenge rattles them.",
+      "examples": [
+        "She gave a nonchalant shrug when they announced her name.",
+        "He tried to look nonchalant, but his hands were shaking."
+      ],
+      "synonyms": [
+        "casual",
+        "unconcerned",
+        "composed"
+      ],
+      "antonyms": [
+        "anxious",
+        "concerned",
+        "flustered"
+      ],
+      "commonMistakes": [
+        "Using it to mean careless or lazy about work: nonchalant is about appearing calm and unconcerned.",
+        "Misspelling it as 'nonchalent'."
+      ],
+      "usageChallenge": "Write about a time you tried to look nonchalant while feeling nervous.",
+      "exercises": {
+        "meaningDistractors": [
+          "Wildly enthusiastic",
+          "Lacking good manners",
+          "Full of energy and noise"
+        ],
+        "contextCorrect": [
+          "Despite the cameras, the young chess champion looked nonchalant.",
+          "His nonchalant reply suggested he had expected the result all along."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "She was so nonchalant before the exam that she paced the corridor biting her nails.",
+            "why": "Pacing and nail-biting show anxiety, the opposite of nonchalant."
+          },
+          {
+            "sentence": "The nonchalant crowd screamed and jumped when the goal went in.",
+            "why": "Screaming and jumping show excitement; nonchalant means calm and unconcerned."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "He gave a ___ wave, as if winning were nothing special.",
+            "answer": "nonchalant"
+          },
+          {
+            "sentence": "She ___ mentioned that she had met the prime minister.",
+            "answer": "nonchalantly"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bowdlerize",
+      "seq": 28,
+      "word": "bowdlerize",
+      "forms": [
+        "bowdlerize",
+        "bowdlerizes",
+        "bowdlerized",
+        "bowdlerizing",
+        "bowdlerise",
+        "bowdlerised",
+        "bowdlerising"
+      ],
+      "ipa": "/ˈbaʊdləraɪz/",
+      "respelling": "BOWD-luh-ryze",
+      "partOfSpeech": "verb",
+      "difficulty": "advanced",
+      "definition": "To remove material considered improper or offensive from a text, often weakening it.",
+      "simpleExplanation": "To bowdlerize a book is to cut out the parts someone thinks are unsuitable.",
+      "story": "Thomas Bowdler was an English doctor who wanted families to be able to read Shakespeare aloud without blushing. In 1807 his sister Henrietta published an anonymous first edition, and in 1818 Thomas brought out a larger one: The Family Shakespeare, with words and passages judged unfit for a family audience cut or changed. Critics mocked it, but it sold well for decades. His name became a verb for any editing that cleans up a text by removing what someone finds offensive, usually at the cost of its meaning.",
+      "etymology": "From Thomas Bowdler (1754–1825), editor of The Family Shakespeare.",
+      "mnemonic": "BOWDLERIZE: Bowdler took a BOWL and scooped out all the rude bits.",
+      "examples": [
+        "The school library stocked a bowdlerized edition of the novel.",
+        "Early translations bowdlerized the poems, removing every reference to wine."
+      ],
+      "synonyms": [
+        "censor",
+        "expurgate",
+        "sanitize"
+      ],
+      "antonyms": [
+        "restore",
+        "leave uncut"
+      ],
+      "commonMistakes": [
+        "Using it for any shortening of a text: bowdlerizing removes content seen as improper, not just length.",
+        "Thinking the British spelling 'bowdlerise' is wrong: both spellings are correct."
+      ],
+      "usageChallenge": "Write about a film, song or book you first saw only in a bowdlerized version.",
+      "exercises": {
+        "meaningDistractors": [
+          "To bowl a cricket ball unfairly",
+          "To summarize a long text",
+          "To decorate a book with illustrations"
+        ],
+        "contextCorrect": [
+          "The TV channel bowdlerized the film, cutting every swear word.",
+          "Scholars restored the passages that earlier editors had bowdlerized."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The editor bowdlerized the 900-page report into a two-page summary.",
+            "why": "Summarizing is not bowdlerizing, which means removing improper content."
+          },
+          {
+            "sentence": "The fast bowler was warned for bowdlerizing in the final over.",
+            "why": "Bowdlerize has nothing to do with cricket bowling."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "The publisher refused to ___ the memoir, swear words and all.",
+            "answer": "bowdlerize"
+          },
+          {
+            "sentence": "We studied a ___ version of the play at school.",
+            "answer": "bowdlerized"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sesquipedalian",
+      "seq": 29,
+      "word": "sesquipedalian",
+      "forms": [
+        "sesquipedalian",
+        "sesquipedalianism"
+      ],
+      "ipa": "/ˌsɛskwɪpɪˈdeɪliən/",
+      "respelling": "ses-kwih-pih-DAY-lee-un",
+      "partOfSpeech": "adjective",
+      "difficulty": "very_advanced",
+      "definition": "Of words: very long, with many syllables. Of a person or style: given to using long words.",
+      "simpleExplanation": "Sesquipedalian describes long words, or someone who loves using them.",
+      "story": "In the first century BC the Roman poet Horace wrote a verse letter on the craft of poetry, now known as the Ars Poetica. In it he warned writers against throwing about sesquipedalia verba, 'words a foot and a half long', when simple ones would move an audience more. Sesqui means 'one and a half' and pes means 'foot'. English scholars took up his joke, and sesquipedalian came to describe long words and the people who love them. The word is, of course, a perfect example of itself.",
+      "etymology": "From Latin sesquipedalis 'a foot and a half long', from sesqui 'one and a half' + pes, ped- 'foot'; from Horace's phrase sesquipedalia verba.",
+      "mnemonic": "SESQUIPEDALIAN: a word so long you need to PEDAL a bicycle from one end to the other.",
+      "examples": [
+        "The professor's sesquipedalian lectures put half the class to sleep.",
+        "Avoid sesquipedalian language in a job application; plain words work better."
+      ],
+      "synonyms": [
+        "polysyllabic",
+        "long-winded",
+        "grandiloquent"
+      ],
+      "antonyms": [
+        "concise",
+        "plain-spoken",
+        "laconic"
+      ],
+      "commonMistakes": [
+        "Using it for a long speech or document: it is about long words, not overall length.",
+        "Using it as straightforward praise for a rich vocabulary: it usually gently mocks showing off."
+      ],
+      "usageChallenge": "Take a sesquipedalian sentence you have read at work and rewrite it in plain English.",
+      "exercises": {
+        "meaningDistractors": [
+          "Relating to walking or feet",
+          "Happening every eighteen months",
+          "Using very few words"
+        ],
+        "contextCorrect": [
+          "His sesquipedalian emails were full of words like 'operationalization'.",
+          "The report's sesquipedalian style hid how little it actually said."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The sesquipedalian hiker covered thirty kilometres a day.",
+            "why": "Despite the Latin for 'foot', it describes long words, not walking."
+          },
+          {
+            "sentence": "Her sesquipedalian reply was a single word: 'No.'",
+            "why": "A one-word reply is laconic, the opposite of sesquipedalian."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "The lawyer's ___ vocabulary confused the jury.",
+            "answer": "sesquipedalian"
+          },
+          {
+            "sentence": "Cut the ___ phrasing and say what you mean.",
+            "answer": "sesquipedalian"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cajole",
+      "seq": 30,
+      "word": "cajole",
+      "forms": [
+        "cajole",
+        "cajoles",
+        "cajoled",
+        "cajoling",
+        "cajolery"
+      ],
+      "ipa": "/kəˈdʒəʊl/",
+      "respelling": "kuh-JOHL",
+      "partOfSpeech": "verb",
+      "difficulty": "intermediate",
+      "definition": "To persuade someone to do something by gentle, persistent coaxing or flattery.",
+      "simpleExplanation": "To cajole someone is to keep gently coaxing until they agree.",
+      "story": "Every evening at seven, the same battle took place in the Sharma house. Six-year-old Anu did not want to eat her vegetables. Her father never shouted. He told her the broccoli was a tiny forest for her toy dinosaurs. He offered to let her choose the bedtime story. He turned the spoon into an aeroplane. By the third promise of a story, the plate was clean. He had cajoled her: no force and no trickery, just patient, cheerful, persistent coaxing.",
+      "etymology": "From French cajoler 'to coax, wheedle'; its earlier origin is uncertain.",
+      "mnemonic": "CAJOLE: coaxing a bird out of its CAge with a JOLly song.",
+      "examples": [
+        "She cajoled her grandmother into trying the new phone.",
+        "After much cajoling, he agreed to sing at the wedding."
+      ],
+      "synonyms": [
+        "coax",
+        "persuade",
+        "sweet-talk"
+      ],
+      "antonyms": [
+        "force",
+        "compel",
+        "coerce"
+      ],
+      "commonMistakes": [
+        "Using it for forcing or threatening someone: cajoling is gentle and persuasive.",
+        "Treating it as identical to inveigle: cajoling is open coaxing, while inveigling suggests deception."
+      ],
+      "usageChallenge": "Write about how someone once cajoled you into something you are now glad you did.",
+      "exercises": {
+        "meaningDistractors": [
+          "To threaten with punishment",
+          "To lock up in a small space",
+          "To laugh at someone unkindly"
+        ],
+        "contextCorrect": [
+          "We cajoled the shopkeeper into opening ten minutes early.",
+          "The coach cajoled one last effort out of the exhausted team."
+        ],
+        "contextIncorrect": [
+          {
+            "sentence": "The guards cajoled the prisoners into the cells at gunpoint.",
+            "why": "Using weapons is coercion; cajole means to coax gently."
+          },
+          {
+            "sentence": "The parrot was cajoled in a small wire cage all day.",
+            "why": "That confuses it with 'caged'; cajole means to coax."
+          }
+        ],
+        "clozes": [
+          {
+            "sentence": "It took a week of ___ to get him to see a doctor.",
+            "answer": "cajoling"
+          },
+          {
+            "sentence": "She ___ the toddler into wearing his raincoat.",
+            "answer": "cajoled"
+          }
         ]
       }
     }
