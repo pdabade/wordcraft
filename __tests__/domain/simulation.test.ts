@@ -39,3 +39,21 @@ describe('90-day simulation', () => {
     expect(p).toMatchObject({ level: Level.Familiar, step: 0 });
   });
 });
+
+describe('120-day scripted simulation (testing.md)', () => {
+  it('ends at the expected level, step and lapse count', () => {
+    // Forgot on day 4 (the second review), right and Easy otherwise.
+    const { p, log } = simulate(120, (day) => (day === 4 ? { correct: false, rating: 'forgot' } : { correct: true, rating: 'easy' }));
+    expect(log).toEqual([
+      'd1 recall L2 s1',
+      'd4 cloze L1 s0',
+      'd5 recall L2 s1',
+      'd8 cloze L2 s2',
+      'd15 context L3 s3',
+      'd29 cloze L3 s4',
+      'd59 sentence L4 s5',
+      'd119 cloze L4 s6',
+    ]);
+    expect(p).toMatchObject({ level: Level.Mastered, step: 6, lapseCount: 1, reviewCount: 8 });
+  });
+});

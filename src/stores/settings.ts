@@ -1,6 +1,12 @@
 import { create } from 'zustand';
 import { getReminderSettings, setReminderSettings } from '@/src/db/repos/settings';
 import { DEFAULT_REMINDERS, shiftTime, type ReminderSettings } from '@/src/domain/reminders';
+import type { Backup } from '@/src/domain/backup';
+import { exportBackup, exportJournalCsv, exportWordsCsv, importBackup, pickBackup } from '@/src/services/backup';
+import { useJournal } from './journal';
+import { useProgress } from './progress';
+import { useToday } from './today';
+import { useWords } from './words';
 import { getPermission, requestPermission, rescheduleAll, type PermissionState } from '@/src/services/notifications';
 
 type Kind = keyof ReminderSettings;
@@ -45,3 +51,25 @@ export const useSettings = create<SettingsState>((set, get) => {
     },
   };
 });
+
+/** After an import every screen's data is stale: reload all stores and rebuild reminders. */
+export function reloadAfterImport(): void {
+  useToday.getState().load();
+  useWords.getState().load();
+  useJournal.getState().load();
+  useProgress.getState().load(useToday.getState().today);
+  void useSettings.getState().load();
+  void rescheduleAll();
+}
+
+/** Export and import actions for the Settings screen; screens never call services directly. */
+export const dataActions = {
+  exportBackup,
+  exportWordsCsv,
+  exportJournalCsv,
+  pickBackup,
+  applyImport: (backup: Backup): void => {
+    importBackup(backup);
+    reloadAfterImport();
+  },
+};
