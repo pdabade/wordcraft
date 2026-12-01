@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "id": "laconic",
+      "seq": 1,
+      "word": "laconic",
+      "forms": ["laconic", "laconically"],
+      "ipa": "/ləˈkɒnɪk/",
+      "respelling": "luh-KON-ik",
+      "partOfSpeech": "adjective",
+      "difficulty": "intermediate",
+      "definition": "Using very few words; brief to the point of seeming curt.",
+      "simpleExplanation": "Someone laconic says a lot with very little.",
+      "story": "The Spartans of ancient Laconia were famous for saying as little as possible. According to a story told by Plutarch, Philip II of Macedon sent them a threatening message: if he brought his army into Laconia, he would destroy their city. The Spartans wrote back a single word: 'If.' Philip never invaded. Their reply was not shy or rude; it was deliberate. One word showed that they were unafraid and that his threat depended on something he had not yet done.",
+      "etymology": "From Greek Lakōnikos, 'of Laconia', the region of Sparta, whose people were famous for terse replies.",
+      "mnemonic": "LACk Of Nouns, Interjections, Chatter: a laconic reply lacks extra words.",
+      "examples": [
+        "Her laconic reply, 'Noted,' told us the matter was closed.",
+        "The coach was laconic in interviews but animated in the dressing room."
+      ],
+      "synonyms": ["terse", "succinct", "pithy"],
+      "antonyms": ["verbose", "garrulous", "long-winded"],
+      "commonMistakes": [
+        "Using it to mean shy or quiet: a laconic person may speak readily, just briefly.",
+        "Using it for written length alone without the sense of deliberate economy."
+      ],
+      "usageChallenge": "Describe someone you know whose short replies say more than long ones would.",
+      "exercises": {
+        "meaningDistractors": ["Lazy and slow to act", "Sad and withdrawn", "Sharply sarcastic"],
+        "contextCorrect": [
+          "His laconic text, 'On my way,' was all the apology we were going to get.",
+          "The general's laconic orders left no room for misunderstanding."
+        ],
+        "contextIncorrect": [
+          { "sentence": "He was too laconic to attend the party.", "why": "Laconic describes speech, not shyness." },
+          { "sentence": "After the long hike she felt laconic and went straight to bed.", "why": "Laconic is about using few words, not about feeling tired." }
+        ],
+        "clozes": [
+          { "sentence": "Asked how the exam went, he answered ___: 'Done.'", "answer": "laconically" },
+          { "sentence": "Her ___ review of the film was just three words long.", "answer": "laconic" }
+        ]
+      }
+    },
+    {
+      "id": "equivocate",
+      "seq": 2,
+      "word": "equivocate",
+      "forms": ["equivocate", "equivocates", "equivocated", "equivocating", "equivocation"],
+      "ipa": "/ɪˈkwɪvəkeɪt/",
+      "respelling": "ih-KWIV-uh-kayt",
+      "partOfSpeech": "verb",
+      "difficulty": "advanced",
+      "definition": "To use vague or ambiguous language so as to avoid committing oneself or telling the whole truth.",
+      "simpleExplanation": "To equivocate is to answer in a slippery way so nobody can pin you down.",
+      "story": "In 1606 the Jesuit priest Henry Garnet was tried in London for his link to the Gunpowder Plot. Prosecutors attacked a doctrine he had defended: that a person under hostile questioning could give a misleading answer while holding a true meaning silently in mind. People called it equivocation. Shakespeare seems to have noticed. In Macbeth, a drunken porter imagines welcoming 'an equivocator' to hell, someone who could swear to either side of a question. The word has kept its whiff of evasion ever since.",
+      "etymology": "From Late Latin aequivocare, 'to call by the same name', from aequus 'equal' and vocare 'to call': words that could mean two things equally.",
+      "mnemonic": "EQUal VOICE for both sides: when you equivocate, you never let one answer win.",
+      "examples": [
+        "When asked whether she would run again, the senator equivocated for five minutes.",
+        "Stop equivocating and tell me whether the report will be ready on Friday."
+      ],
+      "synonyms": ["prevaricate", "hedge", "waffle"],
+      "antonyms": ["commit", "state plainly"],
+      "commonMistakes": [
+        "Using it to mean simply hesitate or be undecided: equivocating means speaking vaguely on purpose to avoid a clear answer.",
+        "Confusing it with equate (to treat as equal)."
+      ],
+      "usageChallenge": "Write a sentence about a time someone gave you a deliberately slippery answer.",
+      "exercises": {
+        "meaningDistractors": [
+          "To treat two things as exactly the same",
+          "To divide something into equal shares",
+          "To speak loudly in order to be heard"
+        ],
+        "contextCorrect": [
+          "The spokesperson equivocated, saying the matter was 'under review' without denying the leak.",
+          "His equivocation about the budget made the board suspicious."
+        ],
+        "contextIncorrect": [
+          { "sentence": "She equivocated between the red and blue dress for an hour.", "why": "Choosing slowly is hesitating; equivocating is about evasive language." },
+          { "sentence": "The new law equivocates men and women in the workplace.", "why": "This confuses it with equate; equivocate is not about making things equal." }
+        ],
+        "clozes": [
+          { "sentence": "Pressed for a yes or no, the minister continued to ___.", "answer": "equivocate" },
+          { "sentence": "After years of ___, the company finally admitted the fault.", "answer": "equivocation" }
+        ]
+      }
+    }
+  ]
+}

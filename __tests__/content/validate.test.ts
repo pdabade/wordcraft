@@ -1,0 +1,55 @@
+import file from '@/src/content/words.json';
+import type { ContentFile, WordEntry } from '@/src/content/types';
+import { validateContent } from '@/src/content/validate';
+
+const base = (file as ContentFile).words[0];
+const entry = (over: Partial<WordEntry> = {}, ex: Partial<WordEntry['exercises']> = {}): WordEntry => ({
+  ...structuredClone(base),
+  ...over,
+  exercises: { ...structuredClone(base.exercises), ...ex },
+});
+const check = (...words: WordEntry[]): string[] => validateContent({ version: 1, words });
+
+describe('validateContent', () => {
+  it('accepts the bundled words.json', () => {
+    expect(validateContent(file as ContentFile)).toEqual([]);
+  });
+
+  it('rejects duplicate id and seq', () => {
+    const errs = check(entry(), entry());
+    expect(errs.join()).toMatch(/duplicate id/);
+    expect(errs.join()).toMatch(/duplicate seq/);
+  });
+
+  it('rejects a missing or empty field', () => {
+    expect(check(entry({ mnemonic: ' ' })).join()).toMatch(/mnemonic is missing/);
+    expect(check(entry({ synonyms: [] })).join()).toMatch(/synonyms must be/);
+  });
+
+  it('enforces story length 60-120 words', () => {
+    expect(check(entry({ story: 'Too short.' })).join()).toMatch(/story has 2 words/);
+    expect(check(entry({ story: 'word '.repeat(121) })).join()).toMatch(/story has 121 words/);
+  });
+
+  it('enforces counts', () => {
+    expect(check(entry({ examples: ['a'] })).join()).toMatch(/2-3 examples/);
+    expect(check(entry({ examples: ['a', 'b', 'c', 'd'] })).join()).toMatch(/2-3 examples/);
+    expect(check(entry({}, { meaningDistractors: ['a', 'b'] })).join()).toMatch(/3 meaningDistractors/);
+    expect(check(entry({}, { contextCorrect: ['a'] })).join()).toMatch(/2\+ contextCorrect/);
+    expect(check(entry({}, { contextIncorrect: [{ sentence: 'a', why: '' }, { sentence: 'b', why: 'c' }] })).join()).toMatch(
+      /2\+ contextIncorrect/,
+    );
+  });
+
+  it('checks cloze gaps and answers', () => {
+    expect(check(entry({}, { clozes: [{ sentence: 'no gap', answer: 'laconic' }] })).join()).toMatch(/exactly one ___/);
+    expect(check(entry({}, { clozes: [{ sentence: '___ and ___', answer: 'laconic' }] })).join()).toMatch(/exactly one ___/);
+    expect(check(entry({}, { clozes: [{ sentence: 'a ___', answer: 'terse' }] })).join()).toMatch(/not in forms/);
+  });
+
+  it('rejects the same difficulty three times in a row, by seq', () => {
+    const w = (id: string, seq: number, difficulty: WordEntry['difficulty']): WordEntry => entry({ id, seq, difficulty });
+    expect(check(w('a', 1, 'advanced'), w('b', 2, 'advanced'), w('c', 4, 'intermediate'))).toEqual([]);
+    expect(check(w('c', 3, 'advanced'), w('a', 1, 'advanced'), w('b', 2, 'advanced')).join()).toMatch(/three times in a row/);
+  });
+});
