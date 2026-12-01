@@ -23,9 +23,14 @@ export default function TodayScreen(): React.JSX.Element {
 
   return (
     <ScrollView style={{ backgroundColor: colors.ground }} contentContainerStyle={[styles.root, { paddingTop: insets.top + 24 }]}>
-      <View>
-        <Text style={[label, { color: colors.muted }]}>{longDate(s.today)}</Text>
-        {subtitle ? <Text style={meta}>{subtitle}</Text> : null}
+      <View style={styles.titleRow}>
+        <View style={{ flex: 1 }}>
+          <Text style={[label, { color: colors.muted }]}>{longDate(s.today)}</Text>
+          {subtitle ? <Text style={meta}>{subtitle}</Text> : null}
+        </View>
+        <Pressable accessibilityRole="button" accessibilityLabel="Settings" onPress={() => router.push('/settings')} style={styles.gear}>
+          <Ionicons name="settings-outline" size={26} color={colors.muted} />
+        </Pressable>
       </View>
 
       {w ? (
@@ -111,6 +116,8 @@ const styles = StyleSheet.create({
   primary: { minHeight: 52, borderRadius: 14, paddingHorizontal: 20, marginTop: 12, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   revRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12 },
   outline: { minHeight: 48, paddingHorizontal: 24, borderWidth: 1, borderRadius: 24, alignItems: 'center', justifyContent: 'center' },
+  titleRow: { flexDirection: 'row', alignItems: 'flex-start', gap: 12 },
+  gear: { minWidth: 44, minHeight: 44, alignItems: 'flex-end', justifyContent: 'center' },
   nudge: { flexDirection: 'row', gap: 14, alignItems: 'flex-start', paddingHorizontal: 4 },
   dev: { flexDirection: 'row', alignItems: 'center', gap: 8, flexWrap: 'wrap' },
   devBtn: { minHeight: 44, minWidth: 44, paddingHorizontal: 12, borderWidth: 1, borderRadius: 10, alignItems: 'center', justifyContent: 'center' },

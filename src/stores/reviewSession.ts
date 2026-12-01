@@ -7,6 +7,7 @@ import { recordReview } from '@/src/db/repos/reviews';
 import type { LocalDate } from '@/src/domain/dates';
 import { buildQueue } from '@/src/domain/queue';
 import { buildQuestion, exercisesFor, type Question } from '@/src/domain/questions';
+import { rescheduleAll } from '@/src/services/notifications';
 import { allowedRatings, applyReview, type Exercise, type Rating, type ReviewInput } from '@/src/domain/srs';
 
 interface Item {
@@ -101,6 +102,7 @@ export const useReviewSession = create<SessionState>((set, get) => {
       const input = reviewInput(rating);
       const after = applyReview(it.progress, input, get().today);
       recordReview({ wordId: it.word.id, before: it.progress, after, exercise: input.exercise, correct: input.correct, rating, today: get().today, now: Date.now() });
+      void rescheduleAll();
       const index = get().index + 1;
       set({ index, reviewed: get().reviewed + 1, ...fresh, phase: index < get().items.length ? 'answering' : 'done' });
     },

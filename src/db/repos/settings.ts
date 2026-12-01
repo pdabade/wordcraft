@@ -1,3 +1,4 @@
+import { DEFAULT_REMINDERS, type ReminderSettings } from '@/src/domain/reminders';
 import { getDb } from '../client';
 
 export function getSetting<T>(key: string): T | null {
@@ -11,4 +12,15 @@ export function setSetting(key: string, value: unknown): void {
     key,
     JSON.stringify(value),
   );
+}
+
+const REMINDERS_KEY = 'reminders';
+
+export function getReminderSettings(): ReminderSettings {
+  const saved = getSetting<Partial<ReminderSettings>>(REMINDERS_KEY);
+  return { ...DEFAULT_REMINDERS, ...saved };
+}
+
+export function setReminderSettings(s: ReminderSettings): void {
+  setSetting(REMINDERS_KEY, s);
 }

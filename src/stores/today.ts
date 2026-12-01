@@ -8,6 +8,7 @@ import { getSetting, setSetting } from '@/src/db/repos/settings';
 import { decideToday } from '@/src/domain/dailyWord';
 import { nudgeWordId } from '@/src/domain/journal';
 import { addDays, todayKey, type LocalDate } from '@/src/domain/dates';
+import { rescheduleAll } from '@/src/services/notifications';
 import { computeStreak, type Streak } from '@/src/domain/streak';
 
 interface TodayState {
@@ -67,6 +68,7 @@ export const useToday = create<TodayState>((set, get) => ({
     if (!word || completed) return;
     completeLesson(today, word.id, Date.now(), addDays(today, 1));
     get().load();
+    void rescheduleAll();
   },
 
   shiftDay: (delta) => {

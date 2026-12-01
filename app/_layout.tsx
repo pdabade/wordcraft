@@ -6,17 +6,20 @@ import {
 } from '@expo-google-fonts/newsreader';
 import { useFonts } from 'expo-font';
 import { reloadAppAsync } from 'expo';
-import { Stack } from 'expo-router';
+import { router, Stack, type Href } from 'expo-router';
+import * as Notifications from 'expo-notifications';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import * as SystemUI from 'expo-system-ui';
 import { useCallback, useEffect, useState } from 'react';
+import { AppState } from 'react-native';
 import { ErrorScreen } from '@/src/components/ui/ErrorScreen';
 import { allWords, contentVersion } from '@/src/content';
 import { getDb } from '@/src/db/client';
 import { migrate } from '@/src/db/migrate';
 import { migrations } from '@/src/db/migrations';
 import { setSetting } from '@/src/db/repos/settings';
+import { rescheduleAll, setupNotifications } from '@/src/services/notifications';
 import { useTheme } from '@/src/theme';
 
 SplashScreen.preventAutoHideAsync();
@@ -63,6 +66,23 @@ export default function RootLayout(): React.JSX.Element | null {
     if (ready || failed) SplashScreen.hideAsync();
   }, [ready, failed]);
 
+  useEffect(() => {
+    if (!ready) return;
+    void setupNotifications().then(rescheduleAll);
+    // Rebuild on every foreground; a tapped reminder opens its screen (also from a cold start).
+    const app = AppState.addEventListener('change', (s) => s === 'active' && void rescheduleAll());
+    const open = (r: Notifications.NotificationResponse | null): void => {
+      const url = r?.notification.request.content.data?.url;
+      if (typeof url === 'string' && url !== '/') router.push(url as Href);
+    };
+    void Notifications.getLastNotificationResponseAsync().then(open);
+    const tap = Notifications.addNotificationResponseReceivedListener(open);
+    return () => {
+      app.remove();
+      tap.remove();
+    };
+  }, [ready]);
+
   if (status.kind === 'error') {
     return <ErrorScreen title={status.step} message={status.message} onRetry={retry} />;
   }
@@ -79,6 +99,10 @@ export default function RootLayout(): React.JSX.Element | null {
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="lesson/[wordId]" options={{ presentation: 'fullScreenModal' }} />
         <Stack.Screen name="journal/edit" options={{ presentation: 'modal' }} />
+        <Stack.Screen
+          name="settings"
+          options={{ headerShown: true, title: '', headerBackTitle: 'Today', headerShadowVisible: false, headerStyle: { backgroundColor: colors.ground }, headerTintColor: colors.accent }}
+        />
         <Stack.Screen name="review/session" options={{ presentation: 'fullScreenModal', gestureEnabled: false }} />
       </Stack>
     </>
