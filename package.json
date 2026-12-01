@@ -43,7 +43,8 @@
     "typecheck": "tsc --noEmit",
     "lint": "expo lint",
     "validate:content": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-content.ts",
-    "print:lessons": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/print-lessons.ts"
+    "print:lessons": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/print-lessons.ts",
+    "content:stats": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/content-stats.ts"
   },
   "private": true,
   "jest": {

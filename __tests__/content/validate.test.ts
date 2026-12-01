@@ -1,6 +1,6 @@
 import file from '@/src/content/words.json';
 import type { ContentFile, WordEntry } from '@/src/content/types';
-import { validateContent } from '@/src/content/validate';
+import { contentWarnings, validateContent } from '@/src/content/validate';
 
 const base = (file as ContentFile).words[0];
 const entry = (over: Partial<WordEntry> = {}, ex: Partial<WordEntry['exercises']> = {}): WordEntry => ({
@@ -66,5 +66,17 @@ describe('validateContent', () => {
     expect(check(entry({ examples: ['She replied laconically.', 'A short reply.'] })).join()).toMatch(/example 2 does not use/);
     expect(check(entry({ examples: ['LACONIC, he was.', 'He spoke laconically.'] }))).toEqual([]);
     expect(check(entry({ forms: ['laconic'], examples: ['laconicism', 'laconic'] }, { clozes: [{ sentence: 'a ___', answer: 'laconic' }] })).join()).toMatch(/example 1/);
+  });
+});
+
+describe('M8 checks', () => {
+  it('rejects the word in its own synonyms or antonyms', () => {
+    expect(check(entry({ synonyms: ['terse', 'Laconic'] })).join()).toMatch(/synonyms must not include the word itself/);
+    expect(check(entry({ antonyms: ['laconically'] })).join()).toMatch(/antonyms must not include/);
+  });
+
+  it("warns when a word appears in another entry's forms", () => {
+    const other = entry({ id: 'terse', seq: 2, word: 'terse', forms: ['terse', 'laconic'], synonyms: ['brief'] });
+    expect(contentWarnings({ version: 1, words: [entry(), other] })).toEqual(['terse: forms include "laconic", which is its own entry (laconic)']);
   });
 });

@@ -1,10 +1,12 @@
 import { create } from 'zustand';
+import { allWords } from '@/src/content';
 import { listAttempts, missedWords } from '@/src/db/repos/challenge';
 import { listDaily } from '@/src/db/repos/daily';
 import { countDue, listProgress } from '@/src/db/repos/progress';
 import { MIN_INTRODUCED, summariseWeeks, type WeekSummary } from '@/src/domain/challenge';
 import { lastDays, levelCounts, type DayDot } from '@/src/domain/dashboard';
 import { isoWeekKey, type LocalDate } from '@/src/domain/dates';
+import { runwayWarning } from '@/src/domain/runway';
 import { computeStreak, type Streak } from '@/src/domain/streak';
 
 interface ProgressState {
@@ -18,6 +20,8 @@ interface ProgressState {
   thisWeek: WeekSummary | null;
   /** Missed words of this week's latest attempt. */
   reviseThese: string[];
+  /** Set only when fewer than 30 unseen words remain. */
+  runway: string | null;
   weeks: WeekSummary[];
   load: (today: LocalDate) => void;
 }
@@ -32,6 +36,7 @@ export const useProgress = create<ProgressState>((set) => ({
   canChallenge: false,
   thisWeek: null,
   reviseThese: [],
+  runway: null,
   weeks: [],
   load: (today) => {
     const progress = listProgress();
@@ -52,6 +57,7 @@ export const useProgress = create<ProgressState>((set) => ({
       thisWeek,
       reviseThese: thisWeek ? missedWords(thisWeek.latest.id) : [],
       weeks,
+      runway: runwayWarning(allWords().length, progress.length),
     });
   },
 }));

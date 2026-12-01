@@ -33,6 +33,10 @@ function checkEntry(w: WordEntry): string[] {
   for (const [i, e] of (Array.isArray(w.examples) ? w.examples : []).entries()) {
     if (!forms.some((f) => usesForm(e, f))) errs.push(`example ${i + 1} does not use the word or one of its forms`);
   }
+  const self = new Set([w.word, ...forms].map((f) => f.toLowerCase()));
+  for (const f of ['synonyms', 'antonyms'] as const) {
+    if (Array.isArray(w[f]) && w[f].some((s) => self.has(s.toLowerCase()))) errs.push(`${f} must not include the word itself`);
+  }
 
   const ex = w.exercises;
   if (!ex) return [...errs, 'exercises is missing'];
@@ -74,4 +78,19 @@ export function validateContent(file: ContentFile): string[] {
     }
   }
   return errs;
+}
+
+/** Non-blocking: a word's id or base form listed among another word's forms (likely a copy-paste slip). */
+export function contentWarnings(file: ContentFile): string[] {
+  const warns: string[] = [];
+  for (const w of file.words) {
+    for (const o of file.words) {
+      if (o.id === w.id || !Array.isArray(o.forms)) continue;
+      const forms = o.forms.map((f) => f.toLowerCase());
+      if (forms.includes(w.id.toLowerCase()) || forms.includes(w.word.toLowerCase())) {
+        warns.push(`${o.id}: forms include "${w.word}", which is its own entry (${w.id})`);
+      }
+    }
+  }
+  return warns;
 }

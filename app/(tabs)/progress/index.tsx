@@ -42,6 +42,8 @@ export default function ProgressScreen(): React.JSX.Element {
         Progress
       </Text>
 
+      {p.runway ? <Text style={[meta, { color: colors.accent }]}>{p.runway}</Text> : null}
+
       <View style={[styles.grid, { borderColor: colors.hairline, backgroundColor: colors.surface }]}>
         {tiles.map(([n, l], i) => (
           <View
