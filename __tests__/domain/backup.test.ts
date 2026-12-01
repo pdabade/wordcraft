@@ -43,6 +43,13 @@ describe('validateBackup', () => {
     const older = validateBackup(backup({ schemaVersion: 1 }), 2);
     expect(older.ok && older.backup.schemaVersion).toBe(2);
   });
+
+  it('refuses a setting value that is not JSON', () => {
+    const b = backup();
+    const withSetting = (value: string): Backup => ({ ...b, tables: { ...b.tables, setting: [{ key: 'reminders', value }] } });
+    expect(validateBackup(withSetting('abc'), 1)).toEqual({ ok: false, error: 'notBackup' });
+    expect(validateBackup(withSetting('{"daily":{"enabled":true}}'), 1).ok).toBe(true);
+  });
 });
 
 describe('CSV', () => {

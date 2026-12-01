@@ -56,6 +56,15 @@ function cellOk(v: unknown, col: Col): boolean {
   return col.startsWith('int') ? Number.isInteger(v) : typeof v === 'string';
 }
 
+function parses(s: string): boolean {
+  try {
+    JSON.parse(s);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 /** Checks shape and every cell's type so a bad file can never reach the database. */
 export function validateBackup(raw: unknown, currentSchema: number): Validation {
   if (!isObj(raw) || raw.app !== 'wordcraft' || !Number.isInteger(raw.schemaVersion) || !isObj(raw.tables)) {
@@ -73,6 +82,8 @@ export function validateBackup(raw: unknown, currentSchema: number): Validation 
       if (!isObj(row) || !cols.every(([c, t]) => cellOk(row[c], t))) return { ok: false, error: 'notBackup' };
     }
   }
+  // getSetting() JSON-parses every value; one bad value would break reminders after import.
+  if (!(tables.setting as Row[]).every((r) => parses(String(r.value)))) return { ok: false, error: 'notBackup' };
   return { ok: true, backup: migrateBackup(raw as unknown as Backup, currentSchema) };
 }
 
