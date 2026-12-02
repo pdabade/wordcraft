@@ -2,9 +2,10 @@ import file from '@/src/content/words.json';
 import type { ContentFile, WordEntry } from '@/src/content/types';
 import { contentWarnings, validateContent } from '@/src/content/validate';
 
-const base = (file as ContentFile).words[0];
+const base = (file as ContentFile).words.find((w) => w.id === 'laconic')!;
 const entry = (over: Partial<WordEntry> = {}, ex: Partial<WordEntry['exercises']> = {}): WordEntry => ({
   ...structuredClone(base),
+  seq: 1,
   ...over,
   exercises: { ...structuredClone(base.exercises), ...ex },
 });
